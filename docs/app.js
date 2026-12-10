@@ -211,6 +211,7 @@ function renderHome() {
     return;
   }
   decksEl.innerHTML = "";
+  renderTopics(decksEl);
   for (const [deck, cards] of groupBy(data.cards, "deck")) {
     const c = counts(cards);
     const el = document.createElement("div");
@@ -229,6 +230,31 @@ function renderHome() {
     decksEl.appendChild(el);
   }
 }
+const topicName = (t) => { const s = t.replace(/[-_/]+/g, " "); return s[0].toUpperCase() + s.slice(1); };
+const matches = (c, f) => f.topic
+  ? (c.topics || []).includes(f.topic)
+  : c.deck === f.deck && (!f.chapter || c.chapter === f.chapter);
+function renderTopics(parent) {
+  const byTopic = new Map();
+  for (const c of data.cards) for (const t of c.topics || []) {
+    if (!byTopic.has(t)) byTopic.set(t, []);
+    byTopic.get(t).push(c);
+  }
+  if (!byTopic.size) return;
+  const el = document.createElement("div");
+  el.className = "deck topics";
+  let html = `<div class="deck-head"><div><h2>Topics</h2>
+    <div class="deck-sub">One subject across all decks: physical facts, markets and how they connect</div></div></div>`;
+  for (const [t, cards] of [...byTopic].sort((a, b) => b[1].length - a[1].length)) {
+    const c = counts(cards);
+    const decks = [...new Set(cards.map((x) => x.deck))];
+    html += `<div class="row"><div><div class="name">${esc(topicName(t))}</div>
+      <div class="info">${badges(c)} · ${lastHtml(c.last)} · ${decks.map(esc).join(", ")}</div></div>
+      <div class="btns">${studyBtns({ topic: t })}</div></div>`;
+  }
+  el.innerHTML = html;
+  parent.appendChild(el);
+}
 function studyBtns(filter) {
   const f = esc(JSON.stringify(filter));
   return `<button data-study="${f}" data-mode="due" class="primary">Study</button>
@@ -242,14 +268,15 @@ document.addEventListener("click", (e) => {
 /* ---------- Study session ---------- */
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function startSession(filter, mode) {
-  let cards = data.cards.filter((c) => c.deck === filter.deck && (!filter.chapter || c.chapter === filter.chapter));
+  let cards = data.cards.filter((c) => matches(c, filter));
+  const label = filter.topic ? topicName(filter.topic) : filter.chapter || filter.deck;
   if (mode === "due") {
     const now = Date.now();
     const due = cards.filter((c) => isDue(c, now)).sort((a, b) => progress.cards[a.id].due - progress.cards[b.id].due);
     cards = [...due, ...shuffle(cards.filter(isNew))];
-    if (!cards.length) { alertInline(`Nothing due in ${filter.chapter || filter.deck}. Use "Cram all" to review anyway.`); return; }
+    if (!cards.length) { alertInline(`Nothing due in ${label}. Use "Cram all" to review anyway.`); return; }
   } else shuffle(cards);
-  session = { title: filter.chapter ? `${filter.deck} · ${filter.chapter}` : filter.deck, queue: cards.slice(), total: cards.length, done: 0, reviewed: 0, again: 0 };
+  session = { title: filter.topic ? `Topic · ${label}` : filter.chapter ? `${filter.deck} · ${filter.chapter}` : filter.deck, queue: cards.slice(), total: cards.length, done: 0, reviewed: 0, again: 0 };
   show("study");
   nextCard();
 }
@@ -266,7 +293,7 @@ function nextCard() {
   $("#study-count").textContent = `${session.queue.length} left`;
   $("#progress-bar").style.width = `${(session.done / session.total) * 100}%`;
   const st = progress.cards[c.id];
-  $("#card-meta").textContent = `${c.chapter} · ${c.type}${st ? ` · last seen ${ago(st.last)}` : " · new"}`;
+  $("#card-meta").textContent = `${session.title.startsWith("Topic") ? `${c.deck} · ` : ""}${c.chapter} · ${c.type}${st ? ` · last seen ${ago(st.last)}` : " · new"}`;
   const front = $("#card-front"), back = $("#card-back");
   if (c.type === "cloze") { front.innerHTML = clozeHtml(c.text, c.cloze, false); back.innerHTML = clozeHtml(c.text, c.cloze, true); }
   else { front.innerHTML = md(c.front); back.innerHTML = md(c.back); }

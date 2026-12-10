@@ -1,6 +1,13 @@
 {
- "generatedAt": "2026-12-10T17:21:49.318Z",
+ "generatedAt": "2026-12-10T17:30:28.392Z",
  "files": [
+  {
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "created": "2026-12-10"
+  },
   {
    "deck": "Energie",
    "chapter": "01 Grundlagen und Verbrauch",
@@ -59,6 +66,251 @@
   }
  ],
  "cards": [
+  {
+   "id": "1d378e4ee1d8",
+   "type": "multiline",
+   "front": "Why is oil the most important commodity on financial markets? Link its physical traits to its market role.",
+   "back": "- Very energy dense: 42 MJ/kg\n- Largest share of world energy use: ≈ 31 %\n- Used in transport, heating and chemicals, so its price feeds into costs across the whole economy (cost-push inflation)",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "id": "80ed5a6fea87",
+   "type": "multiline",
+   "front": "How does the physical quality of crude oil show up in its value?",
+   "back": "- Classified by **weight** (light ↔ heavy) and **sulphur** (sweet ↔ sour)\n- Heavy + sour crude is worth least: less of the valuable content, more minerals",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "id": "c1f09d36b306",
+   "type": "cloze",
+   "text": "Oil value chain: upstream ==extraction (drilling, pumps)== · midstream ==transport, mostly by sea== · downstream ==refining==",
+   "cloze": 0,
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "id": "b05e8bd74761",
+   "type": "cloze",
+   "text": "Oil value chain: upstream ==extraction (drilling, pumps)== · midstream ==transport, mostly by sea== · downstream ==refining==",
+   "cloze": 1,
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "id": "18afd28f5b7d",
+   "type": "cloze",
+   "text": "Oil value chain: upstream ==extraction (drilling, pumps)== · midstream ==transport, mostly by sea== · downstream ==refining==",
+   "cloze": 2,
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "id": "6748f901ef21",
+   "type": "basic",
+   "front": "Why can two refineries earn different amounts from the same barrel of crude?",
+   "back": "Crude is boiled and separated into products at set temperatures. Refineries that extract more products from a barrel are more effective.",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "id": "478307204134",
+   "type": "multiline",
+   "front": "Why is the oil price so exposed to geopolitics?",
+   "back": "- Reserves are concentrated: Venezuela, Middle East, America, CIS + Africa\n- OPEC sets production quotas, so supply is partly a political decision\n- Most oil moves by sea: blocking a chokepoint like Hormuz (≈ 1/5 of world oil flows) cuts supply directly\n- Shocks: 1973, 1979, 1990, 2022, 2026",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "id": "3cdf535c2a2c",
+   "type": "basic",
+   "front": "Why do supply disruptions move the oil price so sharply?",
+   "back": "Commodity demand is relatively **inelastic** (transport and heating still need fuel), so a supply cut has to be absorbed by a large price rise.",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "id": "9fcd6454ce8a",
+   "type": "basic",
+   "front": "Which physical fact about oil drives the futures curve (contango)?",
+   "back": "Storing it costs money. Futures therefore price in storage and financing; when storage runs out, holders of expiring contracts must pay others to take delivery.",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "id": "d9469e8a5694",
+   "type": "multiline",
+   "front": "Explain how the 2022 war in Ukraine links Germany's energy supply to commodity markets.",
+   "back": "- Russia was among Germany's main suppliers of oil (with USA, Kazakhstan, UK) and gas (with Norway, USA)\n- 2022 is one of the major oil shocks\n- As an energy importer, Germany is exposed to rising prices\n- Gas shipped as LNG (e.g. from the USA) can replace supply that is tied to pipelines",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil",
+    "natural-gas"
+   ]
+  },
+  {
+   "id": "027c45012471",
+   "type": "multiline",
+   "front": "How does the physical form of natural gas shape how it is traded?",
+   "back": "- Moves as gas through pipelines, or liquefied as **LNG**\n- LNG can be shipped like other commodities; pipeline gas is tied to its route\n- That is why the energy commodity is listed as \"Natural Gas/LNG\"",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "natural-gas"
+   ]
+  },
+  {
+   "id": "58be226700b4",
+   "type": "cloze",
+   "text": "CO₂ per MJ: lignite ==111 g== · hard coal ==93 g== · oil ==80 g== · natural gas ==56 g==",
+   "cloze": 0,
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "coal",
+    "oil",
+    "natural-gas"
+   ]
+  },
+  {
+   "id": "bc5338dac718",
+   "type": "cloze",
+   "text": "CO₂ per MJ: lignite ==111 g== · hard coal ==93 g== · oil ==80 g== · natural gas ==56 g==",
+   "cloze": 1,
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "coal",
+    "oil",
+    "natural-gas"
+   ]
+  },
+  {
+   "id": "38a571b2b431",
+   "type": "cloze",
+   "text": "CO₂ per MJ: lignite ==111 g== · hard coal ==93 g== · oil ==80 g== · natural gas ==56 g==",
+   "cloze": 2,
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "coal",
+    "oil",
+    "natural-gas"
+   ]
+  },
+  {
+   "id": "d9dcc3ce1329",
+   "type": "cloze",
+   "text": "CO₂ per MJ: lignite ==111 g== · hard coal ==93 g== · oil ==80 g== · natural gas ==56 g==",
+   "cloze": 3,
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "coal",
+    "oil",
+    "natural-gas"
+   ]
+  },
+  {
+   "id": "a001a88bf157",
+   "type": "multiline",
+   "front": "Energy mix forecast (~40 years): what does it imply for oil, gas and coal as commodities?",
+   "back": "- Oil + gas: from ≈ 56 % today to ≈ 50 %\n- Coal: stays at ≈ 25 %, despite being the most CO₂-intensive\n- Renewables: from ≈ 15 % to ≈ 25 %\n- Fossil fuels still make up ≈ 75 %, so they remain core energy commodities",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "oil",
+    "natural-gas",
+    "coal"
+   ]
+  },
+  {
+   "id": "a599bc83dfa4",
+   "type": "multiline",
+   "front": "Why is hard coal traded internationally while lignite is used where it is mined?",
+   "back": "- Hard coal (Steinkohle): 31 MJ/kg, more energy per tonne shipped\n- Lignite (Braunkohle): 19 MJ/kg, less worth transporting, so Germany mines and burns it domestically",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "coal"
+   ]
+  },
+  {
+   "id": "36f340dcc9c4",
+   "type": "basic",
+   "front": "Coal as a commodity: category and main use?",
+   "back": "An **energy** commodity (with oil, natural gas/LNG and electricity). Mainly used to generate electricity and heat.",
+   "deck": "Energy and Markets",
+   "chapter": "01 Fossil Fuels",
+   "source": "Commodity",
+   "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
+   "topics": [
+    "coal"
+   ]
+  },
   {
    "id": "c2de7a03a51e",
    "type": "basic",
@@ -124,56 +376,6 @@
    "type": "basic",
    "front": "Definition Natürliche Ressourcen",
    "back": "Bestandteile der Natur, die direkt/indirekt für menschliche Zwecke (Quelle oder Senke) nutzbar sind",
-   "deck": "Energie",
-   "chapter": "01 Grundlagen und Verbrauch",
-   "source": "",
-   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
-  },
-  {
-   "id": "0b0e94a21d7c",
-   "type": "multiline",
-   "front": "es gibt primärenergieverbrauch und endenergieverbrauch. was ist der unteschied zwischen diesen begriffen? welcher verbrauch ist größer? warum?",
-   "back": "1) primärenergieverbrauch => der verbrauch von primärenergieträgern. er ist größer durch umwandlungsverluste. etwa 2959 TWh in Dt\n2)endenergieverbrauch => der verbrauch der energie, die man quasi selbst konsumiert. etwa 2250 twh in dt",
-   "deck": "Energie",
-   "chapter": "01 Grundlagen und Verbrauch",
-   "source": "",
-   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
-  },
-  {
-   "id": "3420cd565407",
-   "type": "multiline",
-   "front": "Was versteht man unter einem energiemix. aus welchen bestandteilen besteht dieser mix? wie shiften sich die verhältnisse in nächsten 40 jahren",
-   "back": "unter einem energiemix versteht man den cocktail der primärenergieträger, die eingesetzt werden für jeweilige einheit sei es staat oder die ganze welt. heute sieht der energiemix so aus:\n31% = erdöl\n25% = erdgas\n25% = kohle\n15% = erneubaren energiequellen\nin zukunft ist damit zu rechnen, dass etwa 50% mit erdgas und erdöl, etwa 25% prozent mit kohle, und 25 % mit ee",
-   "deck": "Energie",
-   "chapter": "01 Grundlagen und Verbrauch",
-   "source": "",
-   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
-  },
-  {
-   "id": "61ac5e4e02a0",
-   "type": "multiline",
-   "front": "wie ist der gesamt energieverbrauch deutschlang ausgelegt(für welche bereiche eingsetzt)? was ist die aufteilung der deckung für den energieverbrauch?",
-   "back": "der energieverbrauch in deutschland wird für folgende anwendungsfelder eingesetzt:\n- industrie 624 twh bzw 27,5%\n- haushalte 632 twh bzw 27,9%\n- verkehr 698 twh bzw 30,8%\n- GHD 314 twh bzw 14%\ndie deckung sieht folgendermaßen aus:\n- 80% fossile et\n- 20% ee",
-   "deck": "Energie",
-   "chapter": "01 Grundlagen und Verbrauch",
-   "source": "",
-   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
-  },
-  {
-   "id": "6b73e35531d0",
-   "type": "multiline",
-   "front": "**Rolle**\nDer weltweit wichtigste Energieträger und wird es auch in der näher Zukunft bleiben:\n- 31% des gesamten Energieverbrauchs geht auf diesen energieträger zurürck\n**DE**\nDeutschlands Versorgung mit Öl wird zu 57% durch Russland, USA, Kasachstan, UK\n**Energiegehalt**\n- Energiegehalt: 42 MJ/kg\n- CO2 Ausstoß: 80 g CO2/MJ\n- bzw. 3000 g CO2/l\n**Einsatzbereiche**\nEröl dient hauptsächlich der bereitstellung der mechanischen Kraft im Verkehr + Wärme in Gebäudesektor. Außerdem als nicht-energetischer Rohstoff in Chemieindustrie nutzbar.",
-   "back": "steckbrif erdöl: rolle bzw perspektiven, stand de, energiegehalt, einsatzbereich",
-   "deck": "Energie",
-   "chapter": "01 Grundlagen und Verbrauch",
-   "source": "",
-   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
-  },
-  {
-   "id": "49d5d501e405",
-   "type": "multiline",
-   "front": "**Beispiele**\n- Windenergie\n- Photovoltaik\n- Biomasse\n- Wasserenergie\n**Rolle**\nEtwa 14% der weltweiten Energieversorgung durch EE gedeckt (überwiegend Wasser und Biomasse)\n**DE**\nIn DE wird  die Hälfte bzw. 50,6% des erzeugten Stroms durch EE verursacht. EE dienen überwiegend der Bereitstellung von Strom.\n**CO2 Ausstoß**\n- Photovoltaik: 15,3 g CO2/MJ\n- Wind onshore: 2,43 g CO2/MJ\n- Wind offshore: 1,17 g CO2/MJ\n- Wasserkraft: 0,75 g CO2/MJ",
-   "back": "steckbrief ee: rolle bzw perspektiven, stand de",
    "deck": "Energie",
    "chapter": "01 Grundlagen und Verbrauch",
    "source": "",
@@ -290,49 +492,45 @@
    "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
   },
   {
-   "id": "d1aa10596607",
+   "id": "ecdca6dfbecb",
    "type": "multiline",
-   "front": "steckbrif erdöl: rolle bzw perspektiven, stand de, energiegehalt, einsatzbereich",
-   "back": "**Rolle**\nDer weltweit wichtigste Energieträger und wird es auch in der näher Zukunft bleiben:\n- 31% des gesamten Energieverbrauchs geht auf diesen energieträger zurürck\n**DE**\nDeutschlands Versorgung mit Öl wird zu 57% durch Russland, USA, Kasachstan, UK\n**Energiegehalt**\n- Energiegehalt: 42 MJ/kg\n- CO2 Ausstoß: 80 g CO2/MJ\n- bzw. 3000 g CO2/l\n**Einsatzbereiche**\nEröl dient hauptsächlich der bereitstellung der mechanischen Kraft im Verkehr + Wärme in Gebäudesektor. Außerdem als nicht-energetischer Rohstoff in Chemieindustrie nutzbar.",
+   "front": "Steckbrief Erdöl: Rolle, Stand DE, Energiegehalt, Einsatzbereiche?",
+   "back": "**Rolle**\nDer weltweit wichtigste Energieträger und wird es auch in der nahen Zukunft bleiben:\n- 31% des gesamten Energieverbrauchs geht auf diesen energieträger zurück\n**DE**\nDeutschlands Versorgung mit Öl wird zu 57% durch Russland, USA, Kasachstan, UK\n**Energiegehalt**\n- Energiegehalt: 42 MJ/kg\n- CO2 Ausstoß: 80 g CO2/MJ\n- bzw. 3000 g CO2/l\n**Einsatzbereiche**\nErdöl dient hauptsächlich der Bereitstellung der mechanischen Kraft im Verkehr + Wärme in Gebäudesektor. Außerdem als nicht-energetischer Rohstoff in Chemieindustrie nutzbar.",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "oil"
+   ]
+  },
+  {
+   "id": "39fec7ddc1ad",
+   "type": "multiline",
+   "front": "Steckbrief Erdgas: Rolle, Stand DE, Energiegehalt, Einsatzbereiche?",
+   "back": "**Rolle**\nEin wichtiger Energieträger, etwa 25 % des Konsums. Außerdem noch über Jahrzehnte verfügbar. Wird als in gasform oder LNG transportiert.\n**DE**\nDeutschlands Versorgung mit Erdgas wird durch Russland, Norwegen, US\n**Energiegehalt**\n- Energiegehalt: 40-50 MJ/kg bzw 40 mj/m^3\n- CO2 Ausstoß: 56 g CO2/MJ bzw.\n- 1777g CO2/m^3\n**Einsatzbereiche**\n Erdgas dient der Bereitstellung von Wärme in der Industrie und im Gebäudesektor, aber auch Stromerzeugung in Gaskraftwerken",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "natural-gas"
+   ]
+  },
+  {
+   "id": "2f4b7a15536a",
+   "type": "multiline",
+   "front": "Steckbrief Erneuerbare Energien: Beispiele, Rolle, Stand DE, CO2 Ausstoß?",
+   "back": "**Beispiele**\n- Windenergie\n- Photovoltaik\n- Biomasse\n- Wasserenergie\n**Rolle**\nEtwa 14% der weltweiten Energieversorgung durch EE gedeckt (überwiegend Wasser und Biomasse)\n**DE**\nIn DE wird die Hälfte bzw. 50,6% des erzeugten Stroms durch EE verursacht. EE dienen überwiegend der Bereitstellung von Strom.\n**CO2 Ausstoß**\n- Photovoltaik: 15,3 g CO2/MJ\n- Wind onshore: 2,43 g CO2/MJ\n- Wind offshore: 1,17 g CO2/MJ\n- Wasserkraft: 0,75 g CO2/MJ",
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
    "file": "Flashcards/Energy/Energie/02 Energieträger.md"
   },
   {
-   "id": "8b1c2839fb66",
+   "id": "ecc9b97902c5",
    "type": "multiline",
-   "front": "steckbrif erdgas: rolle bzw perspektiven, stand de",
-   "back": "**Rolle**\nEin wichtiger Energieträger, etwa 25% Prozent des Konsums. Außerdem noch über Jahrzehnte erschöpfbar. Wird als in gasform oder LNG transportiert.\n**DE**\nDeutschlands Versorgung mit Erdgas wird durch Russland, Norwegen, US\n**Energiegehalt**\n- Energiegehalt: 40-50 MJ/kg bzw 40 mj/m^3\n- CO2 Ausstoß: 56 g CO2/MJ bzw.\n- 1777g CO2/m^3\n**Einsatzbereiche**\n Erdgas dient der Bereitstellung von Wärme in der Industrie und im Gebäudesektor, aber auch Stromerzeugung in Gaskraftwerken",
-   "deck": "Energie",
-   "chapter": "02 Energieträger",
-   "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
-  },
-  {
-   "id": "37b50283b030",
-   "type": "multiline",
-   "front": "**Rolle**\nEin wichtiger Energieträger, etwa 25% Prozent des Konsums. Außerdem noch über Jahrzehnte erschöpfbar. Wird als in gasform oder LNG transportiert.\n**DE**\nDeutschlands Versorgung mit Erdgas wird durch Russland, Norwegen, US\n**Energiegehalt**\n- Energiegehalt: 40-50 MJ/kg bzw 40 mj/m^3\n- CO2 Ausstoß: 56 g CO2/MJ bzw.\n- 1777g CO2/m^3\n**Einsatzbereiche**\n Erdgas dient der Bereitstellung von Wärme in der Industrie und im Gebäudesektor, aber auch Stromerzeugung in Gaskraftwerken",
-   "back": "steckbrif erdgas: rolle bzw perspektiven, stand de",
-   "deck": "Energie",
-   "chapter": "02 Energieträger",
-   "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
-  },
-  {
-   "id": "90805413e91d",
-   "type": "multiline",
-   "front": "steckbrief ee: rolle bzw perspektiven, stand de",
-   "back": "**Beispiele**\n- Windenergie\n- Photovoltaik\n- Biomasse\n- Wasserenergie\n**Rolle**\nEtwa 14% der weltweiten Energieversorgung durch EE gedeckt (überwiegend Wasser und Biomasse)\n**DE**\nIn DE wird  die Hälfte bzw. 50,6% des erzeugten Stroms durch EE verursacht. EE dienen überwiegend der Bereitstellung von Strom.\n**CO2 Ausstoß**\n- Photovoltaik: 15,3 g CO2/MJ\n- Wind onshore: 2,43 g CO2/MJ\n- Wind offshore: 1,17 g CO2/MJ\n- Wasserkraft: 0,75 g CO2/MJ",
-   "deck": "Energie",
-   "chapter": "02 Energieträger",
-   "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
-  },
-  {
-   "id": "c5471153c99d",
-   "type": "multiline",
-   "front": "steckbrif kernenergie: rolle bzw perspektiven, stand de",
+   "front": "Steckbrief Kernenergie: Rolle, DE und in der Welt, Energiegehalt, Einsatzbereiche?",
    "back": "**Rolle**\nAus geologischer Sicht sind keine Engpässe zu merken in nächsten Jahrzehnten. Kasachstan hat etwa 50% des Uranmarkts.\n**DE und in der Welt**\nDurch Gesetz keine Atomkraftwerke im Einsatz. Durch Fukushima und andere politische Einflüsse. Etwa 57 heute im Bau und 38 davon in Asien\n**Energiegehalt**\n- Keine CO2 Ausstöße direkt, indirekt 2-16g CO2/J\n**Einsatzbereiche**\nHauptsächlich dient die Kernenergie der Stromerzeugung.",
    "deck": "Energie",
    "chapter": "02 Energieträger",
@@ -340,34 +538,17 @@
    "file": "Flashcards/Energy/Energie/02 Energieträger.md"
   },
   {
-   "id": "3ccb702fef49",
+   "id": "6a3e3df0c425",
    "type": "multiline",
-   "front": "**Rolle**\nAus geologischer Sicht sind keine Engpässe zu merken in nächsten Jahrzehnten. Kasachstan hat etwa 50% des Uranmarkts.\n**DE und in der Welt**\nDurch Gesetz keine Atomkraftwerke im Einsatz. Durch Fukushima und andere politische Einflüsse. Etwa 57 heute im Bau und 38 davon in Asien\n**Energiegehalt**\n- Keine CO2 Ausstöße direkt, indirekt 2-16g CO2/J\n**Einsatzbereiche**\nHauptsächlich dient die Kernenergie der Stromerzeugung.",
-   "back": "steckbrif kernenergie: rolle bzw perspektiven, stand de",
+   "front": "Steckbrief Kohle: Rolle, Stand DE, Energiegehalt, Einsatzbereiche?",
+   "back": "**Rolle**\nAus rohstoffgeologischer Sicht reichen die Vorräte an diese Ressource noch für mehrere Jahrzente. Sie wird eine wichtige Rolle in der Energieversorgung auch in Zukunft spielen\n**DE**\nDeutschlands Versorgung mit Kohle: Braunkohle aus dem Inland, Steinkohle aus anderen Ländern\n**Energiegehalt**\nBraunkohle:\n- Energiegehalt: 19 MJ/kg\n- CO2 Ausstoß: 111 g CO2/MJ\n- bzw. 952 g CO2/kg\nSteinkohle wird international gehandelt:\n- Energiegehalt: 31 MJ/kg\n- CO2 Ausstoß: 93g CO2/MJ\n- bzw. 2756g CO2/kg\n**Einsatzbereiche**\nKohle nutzt man hauptsächlich zur Erzeugung von Strom bzw. Bereitstellung von Wärme.",
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
-  },
-  {
-   "id": "61c42324f453",
-   "type": "multiline",
-   "front": "steckbrif kohle: rolle bzw perspektiven, stand de",
-   "back": "**Rolle**\nAus rohstoffgeologischer Sicht reichen die Vorräte an diese resourcce noch für mehrere Jahrzente. Sie wird eine wichtige Rolle in der Energieversorgung auch in Zukunftspielen\n**DE**\nDeutschlands Versorgung mit _: inland für die braun_ und andere länder\n**Energiegehalt**\nBraunkohle:\n- Energiegehalt: 19 MJ/kg\n- CO2 Ausstoß: 111 g CO2/MJ\n- bzw. 952 g CO2/kg\nSteinkohle wird international gehandelt:\n- Energiegehalt: 31 MJ/kg\n- CO2 Ausstoß: 93g CO2/MJ\n- bzw. 2756g CO2/kg\n**Einsatzbereiche**\n_ nutzt man hauptächlich zur Erzeugnung von Strom bzw. Bereitstellung von Wärme.",
-   "deck": "Energie",
-   "chapter": "02 Energieträger",
-   "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
-  },
-  {
-   "id": "eacd040b7f7d",
-   "type": "multiline",
-   "front": "**Rolle**\nAus rohstoffgeologischer Sicht reichen die Vorräte an diese resourcce noch für mehrere Jahrzente. Sie wird eine wichtige Rolle in der Energieversorgung auch in Zukunftspielen\n**DE**\nDeutschlands Versorgung mit _: inland für die braun_ und andere länder\n**Energiegehalt**\nBraunkohle:\n- Energiegehalt: 19 MJ/kg\n- CO2 Ausstoß: 111 g CO2/MJ\n- bzw. 952 g CO2/kg\nSteinkohle wird international gehandelt:\n- Energiegehalt: 31 MJ/kg\n- CO2 Ausstoß: 93g CO2/MJ\n- bzw. 2756g CO2/kg\n**Einsatzbereiche**\n_ nutzt man hauptächlich zur Erzeugnung von Strom bzw. Bereitstellung von Wärme.",
-   "back": "steckbrif kohle: rolle bzw perspektiven, stand de",
-   "deck": "Energie",
-   "chapter": "02 Energieträger",
-   "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "coal"
+   ]
   },
   {
    "id": "847a6df41d07",
@@ -377,7 +558,12 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "oil",
+    "natural-gas",
+    "coal"
+   ]
   },
   {
    "id": "5eabd06a019d",
@@ -387,7 +573,12 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "oil",
+    "natural-gas",
+    "coal"
+   ]
   },
   {
    "id": "a9169e9d87c8",
@@ -397,7 +588,12 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "oil",
+    "natural-gas",
+    "coal"
+   ]
   },
   {
    "id": "e63638656ac0",
@@ -407,7 +603,12 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "oil",
+    "natural-gas",
+    "coal"
+   ]
   },
   {
    "id": "caa9ae2fccf7",
@@ -427,7 +628,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "48a7cd2c95a6",
@@ -437,7 +641,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "579d5a2f28f8",
@@ -447,7 +654,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "d65218f11a73",
@@ -457,7 +667,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "c9b0c82a02ad",
@@ -467,7 +680,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "a103b73c150a",
@@ -477,7 +693,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "natural-gas"
+   ]
   },
   {
    "id": "628a85c20657",
@@ -487,7 +706,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "natural-gas"
+   ]
   },
   {
    "id": "b64d7dde998c",
@@ -497,7 +719,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "natural-gas"
+   ]
   },
   {
    "id": "a083999348d8",
@@ -507,7 +732,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "natural-gas"
+   ]
   },
   {
    "id": "334fc18127e6",
@@ -517,7 +745,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "natural-gas"
+   ]
   },
   {
    "id": "2ed3da87e12e",
@@ -527,7 +758,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "natural-gas"
+   ]
   },
   {
    "id": "5d848436eef9",
@@ -617,7 +851,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "coal"
+   ]
   },
   {
    "id": "873f8b09c4d6",
@@ -627,7 +864,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "coal"
+   ]
   },
   {
    "id": "0838dcae552d",
@@ -637,7 +877,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "coal"
+   ]
   },
   {
    "id": "49d1a43e2a04",
@@ -647,7 +890,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "coal"
+   ]
   },
   {
    "id": "bc1e09bf6752",
@@ -657,7 +903,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "coal"
+   ]
   },
   {
    "id": "aad4ab18ef67",
@@ -667,7 +916,10 @@
    "deck": "Energie",
    "chapter": "02 Energieträger",
    "source": "",
-   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "topics": [
+    "coal"
+   ]
   },
   {
    "id": "ccecb251828d",
@@ -927,7 +1179,10 @@
    "deck": "Financial Markets",
    "chapter": "01 Markets and Macroeconomic Indicators",
    "source": "Gross Domestic Product",
-   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "4b563ade8644",
@@ -1637,7 +1892,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "c5269b55beb8",
@@ -1647,7 +1905,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "851cda0450d4",
@@ -1657,7 +1918,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "69ebe608fa1b",
@@ -1667,7 +1931,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "027d8dfebd93",
@@ -1677,7 +1944,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "ac53caba6b0c",
@@ -1687,7 +1957,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "9a4d86acdb9a",
@@ -1737,7 +2010,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "7325d0614dcc",
@@ -1757,7 +2033,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "a748d7b360b0",
@@ -1767,7 +2046,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "89f28ed16913",
@@ -1777,7 +2059,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "26afa3a5f633",
@@ -1787,7 +2072,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "7b094c5b423b",
@@ -1797,7 +2085,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "9156b32f26ca",
@@ -1807,7 +2098,10 @@
    "deck": "Financial Markets",
    "chapter": "05 Commodities Markets",
    "source": "Commodities Markets",
-   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "f18890dae5a5",
@@ -1917,7 +2211,10 @@
    "deck": "Financial Markets",
    "chapter": "06 Connections",
    "source": "Financial Markets - Main",
-   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "f1c54c73a653",
@@ -1927,7 +2224,10 @@
    "deck": "Financial Markets",
    "chapter": "06 Connections",
    "source": "Financial Markets - Main",
-   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "c0aa56aace94",
@@ -1937,7 +2237,10 @@
    "deck": "Financial Markets",
    "chapter": "06 Connections",
    "source": "Financial Markets - Main",
-   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "254176bb2e01",
@@ -2017,7 +2320,10 @@
    "deck": "Financial Markets",
    "chapter": "06 Connections",
    "source": "Financial Markets - Main",
-   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md",
+   "topics": [
+    "oil"
+   ]
   },
   {
    "id": "bdb9b5f0d25c",

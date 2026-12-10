@@ -41,6 +41,13 @@ The ==hurdle rate== is the minimum acceptable return on an investment.
 
 `source` may list one main note; put further sources in the card text only if needed.
 
+### Topics (cross-deck links)
+
+A card can carry topic tags on its own last line, e.g. `#topic/oil` or `#topic/oil #topic/natural-gas`. The app's "Topics" section studies one topic across all decks. Existing topics: `oil`, `natural-gas`, `coal`. When new cards touch an existing topic, tag them.
+
+Cards that connect two areas (e.g. physical traits of a commodity ↔ its market behaviour) go in
+`Flashcards/Connections/<Area A> and <Area B>/<NN> <Theme>.md` (deck e.g. `Energy and Markets`), and every one gets a topic tag.
+
 ## Parser (scripts/build.mjs)
 
 - Cards are separated by blank lines; never put a blank line inside a card.

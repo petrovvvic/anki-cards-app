@@ -60,12 +60,16 @@ function parseFile(file, vault) {
   const deck = meta.deck || tag[1].replace(/[-_]/g, " ");
   const chapter = meta.chapter || path.basename(file, ".md");
   const source = (meta.source || "").replace(/^\[\[|\]\]$/g, "").split("|")[0];
-  const base = { deck, chapter, source, file: rel };
+  const fileBase = { deck, chapter, source, file: rel };
   const cards = [];
   const warnings = [];
 
   const blocks = body.split(/\r?\n\s*\r?\n/);
   for (const block of blocks) {
+    // Optional cross-deck topics: a tag-only line such as "#topic/oil" inside the card.
+    const topics = [...new Set(block.split(/\r?\n/).filter((l) => TAG_LINE.test(l))
+      .flatMap((l) => [...l.matchAll(/#topic\/([\w\-/]+)/g)].map((m) => m[1])))];
+    const base = { ...fileBase, ...(topics.length ? { topics } : {}) };
     const lines = block.split(/\r?\n/).filter((l) => !TAG_LINE.test(l) && !HEADING.test(l));
     while (lines.length && !lines[0].trim()) lines.shift();
     while (lines.length && !lines[lines.length - 1].trim()) lines.pop();
@@ -91,7 +95,7 @@ function parseFile(file, vault) {
       warnings.push(`${rel}: skipped block (no card syntax): "${text.slice(0, 60)}${text.length > 60 ? "…" : ""}"`);
     }
   }
-  return { cards, warnings, meta: { ...base, created: meta.created || "" } };
+  return { cards, warnings, meta: { ...fileBase, created: meta.created || "" } };
 }
 
 const env = loadEnv();
@@ -127,5 +131,7 @@ fs.writeFileSync(path.join(ROOT, "docs", "cards.json"), JSON.stringify(out, null
 
 const byType = cards.reduce((a, c) => ((a[c.type] = (a[c.type] || 0) + 1), a), {});
 const decks = new Set(cards.map((c) => c.deck));
+const topics = cards.flatMap((c) => c.topics || []).reduce((a, t) => ((a[t] = (a[t] || 0) + 1), a), {});
 console.log(`Built docs/cards.json: ${cards.length} cards in ${decks.size} deck(s) from ${fileMeta.length} file(s)`, byType);
+if (Object.keys(topics).length) console.log("Topics:", topics);
 for (const w of warnings) console.warn("warning:", w);
