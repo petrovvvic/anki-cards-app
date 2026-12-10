@@ -187,78 +187,72 @@ function counts(cards) {
   const now = Date.now();
   return { total: cards.length, due: cards.filter((c) => isDue(c, now)).length, fresh: cards.filter(isNew).length, last: lastOf(cards) };
 }
-function badges(c) {
-  return [
-    c.due ? `<span class="badge due">${c.due} due</span>` : "",
-    c.fresh ? `<span class="badge new">${c.fresh} new</span>` : "",
-    `<span class="badge">${c.total} cards</span>`,
-  ].filter(Boolean).join(" · ");
+function metaLine(c, extra = "") {
+  const parts = [`${c.total} cards`];
+  if (c.fresh) parts.push(`${c.fresh} new`);
+  parts.push(c.last ? `rehearsed ${ago(c.last)}` : "not rehearsed yet");
+  if (extra) parts.push(extra);
+  const stale = c.last && Date.now() - c.last > 7 * DAY;
+  return `<span${stale ? ' class="stale"' : ""}>${parts.map(esc).join(" · ")}</span>`;
 }
-function lastHtml(ts) {
-  const stale = !ts || Date.now() - ts > 7 * DAY;
-  return `<span class="${stale ? "stale" : ""}">Last rehearsed: ${ago(ts)}</span>`;
+function row(name, c, filter, extra, cls = "") {
+  return `<div class="row ${cls}">
+    <div class="row-main"><div class="name">${esc(name)}</div><div class="meta">${metaLine(c, extra)}</div></div>
+    <div class="row-side">${c.due ? `<span class="due">${c.due} due</span>` : ""}${studyBtns(filter)}</div>
+  </div>`;
 }
 function renderHome() {
   show("home");
   const all = counts(data.cards);
-  $("#summary").innerHTML = [
-    [all.due, "Due now"], [all.fresh, "New"], [all.total, "Total cards"], [ago(all.last), "Last rehearsal"],
-  ].map(([v, l]) => `<div class="stat"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
+  const deckCount = new Set(data.cards.map((c) => c.deck)).size;
+  const headline = !data.cards.length ? "No cards yet."
+    : all.due ? `${all.due} card${all.due === 1 ? "" : "s"} due.`
+    : all.fresh ? "Nothing due. Time to learn something new."
+    : "All caught up.";
+  $("#summary").innerHTML = `
+    <h1>${headline}</h1>
+    <p class="lede">${all.last ? `Last rehearsal ${ago(all.last)}.` : "You haven't rehearsed yet."} ${all.total} cards across ${deckCount} deck${deckCount === 1 ? "" : "s"}.</p>
+    <div class="stats">${[[all.due, "Due"], [all.fresh, "New"], [all.total, "Total"], [ago(all.last), "Last rehearsal"]]
+      .map(([v, l]) => `<div class="stat"><div class="l">${l}</div><div class="v">${v}</div></div>`).join("")}</div>`;
 
   const decksEl = $("#decks");
   if (!data.cards.length) {
-    decksEl.innerHTML = `<div class="empty">No flashcards yet. Finish a chapter and ask Claude to make cards, then run <code>scripts/publish.sh</code>.</div>`;
+    decksEl.innerHTML = `<p class="lede">Finish a chapter and ask Claude to make cards, then run <code>scripts/publish.sh</code>.</p>`;
     return;
   }
-  decksEl.innerHTML = "";
-  renderTopics(decksEl);
+  let html = renderTopics(), first = true;
   for (const [deck, cards] of groupBy(data.cards, "deck")) {
-    const c = counts(cards);
-    const el = document.createElement("div");
-    el.className = "deck";
-    let html = `<div class="deck-head"><div><h2>${esc(deck)}</h2>
-      <div class="deck-sub">${badges(c)} · ${lastHtml(c.last)}</div></div>
-      <div class="btns">${studyBtns({ deck })}</div></div>`;
+    html += `<section class="group"><div class="label">${first ? "Decks" : "&nbsp;"}</div><div class="list">`; first = false;
+    html += row(deck, counts(cards), { deck }, "", "row-head");
     for (const [chapter, chCards] of groupBy(cards, "chapter")) {
-      const cc = counts(chCards);
-      const src = chCards[0].source ? ` · ${esc(chCards[0].source)}` : "";
-      html += `<div class="row"><div><div class="name">${esc(chapter)}</div>
-        <div class="info">${badges(cc)} · ${lastHtml(cc.last)}${src}</div></div>
-        <div class="btns">${studyBtns({ deck, chapter })}</div></div>`;
+      html += row(chapter, counts(chCards), { deck, chapter }, chCards[0].source || "");
     }
-    el.innerHTML = html;
-    decksEl.appendChild(el);
+    html += `</div></section>`;
   }
+  decksEl.innerHTML = html;
 }
 const topicName = (t) => { const s = t.replace(/[-_/]+/g, " "); return s[0].toUpperCase() + s.slice(1); };
 const matches = (c, f) => f.topic
   ? (c.topics || []).includes(f.topic)
   : c.deck === f.deck && (!f.chapter || c.chapter === f.chapter);
-function renderTopics(parent) {
+function renderTopics() {
   const byTopic = new Map();
   for (const c of data.cards) for (const t of c.topics || []) {
     if (!byTopic.has(t)) byTopic.set(t, []);
     byTopic.get(t).push(c);
   }
-  if (!byTopic.size) return;
-  const el = document.createElement("div");
-  el.className = "deck topics";
-  let html = `<div class="deck-head"><div><h2>Topics</h2>
-    <div class="deck-sub">One subject across all decks: physical facts, markets and how they connect</div></div></div>`;
+  if (!byTopic.size) return "";
+  let html = `<section class="group"><div class="label">Topics <span>Across all decks</span></div><div class="list">`;
   for (const [t, cards] of [...byTopic].sort((a, b) => b[1].length - a[1].length)) {
-    const c = counts(cards);
     const decks = [...new Set(cards.map((x) => x.deck))];
-    html += `<div class="row"><div><div class="name">${esc(topicName(t))}</div>
-      <div class="info">${badges(c)} · ${lastHtml(c.last)} · ${decks.map(esc).join(", ")}</div></div>
-      <div class="btns">${studyBtns({ topic: t })}</div></div>`;
+    html += row(topicName(t), counts(cards), { topic: t }, decks.join(", "));
   }
-  el.innerHTML = html;
-  parent.appendChild(el);
+  return html + `</div></section>`;
 }
 function studyBtns(filter) {
   const f = esc(JSON.stringify(filter));
-  return `<button data-study="${f}" data-mode="due" class="primary">Study</button>
-          <button data-study="${f}" data-mode="all">Cram all</button>`;
+  return `<button data-study="${f}" data-mode="due" class="btn dark">Study</button>
+          <button data-study="${f}" data-mode="all" class="btn">Cram</button>`;
 }
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-study]");
@@ -282,8 +276,8 @@ function startSession(filter, mode) {
 }
 function alertInline(msg) {
   const el = document.createElement("div");
-  el.className = "empty"; el.style.marginBottom = "16px"; el.textContent = msg;
-  $("#decks").prepend(el); setTimeout(() => el.remove(), 4000);
+  el.className = "toast"; el.textContent = msg;
+  document.body.appendChild(el); setTimeout(() => el.remove(), 3500);
 }
 function nextCard() {
   if (!session.queue.length) return finishSession();
