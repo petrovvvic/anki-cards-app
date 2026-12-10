@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <header>
+    <a href="#" id="home-link" class="brand">Flashcards</a>
+    <div class="header-right">
+      <span id="sync-status" class="sync" title="Progress sync status"></span>
+      <button id="settings-btn" class="icon-btn" aria-label="Settings">Settings</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home-view">
+      <div id="summary" class="summary"></div>
+      <div id="decks"></div>
+    </section>
+
+    <section id="study-view" hidden>
+      <div class="study-top">
+        <button id="back-btn" class="link-btn">← Decks</button>
+        <span id="study-title"></span>
+        <span id="study-count" class="muted"></span>
+      </div>
+      <div class="progress"><div id="progress-bar"></div></div>
+      <article id="card" class="card">
+        <div class="card-meta" id="card-meta"></div>
+        <div id="card-front" class="card-front"></div>
+        <div id="card-back" class="card-back" hidden></div>
+      </article>
+      <div class="actions">
+        <button id="show-btn" class="primary">Show answer <kbd>Space</kbd></button>
+        <div id="rate-btns" class="rate" hidden>
+          <button data-rate="1" class="again">Again<small></small></button>
+          <button data-rate="2" class="hard">Hard<small></small></button>
+          <button data-rate="3" class="good">Good<small></small></button>
+          <button data-rate="4" class="easy">Easy<small></small></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="done-view" hidden>
+      <div class="card done">
+        <h2>Session complete</h2>
+        <p id="done-text"></p>
+        <button id="done-btn" class="primary">Back to decks</button>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="settings">
+    <form method="dialog">
+      <h2>Progress sync</h2>
+      <p class="muted">Rehearsal history is committed to <code>progress.json</code> on the
+        <code>progress</code> branch of the repo, so it syncs between devices. You need a
+        fine-grained GitHub token with <b>Contents: read and write</b> on this repo only.
+        The token is kept in this browser's local storage and is never committed.</p>
+      <label>Repository (owner/name)<input id="repo-input" placeholder="owner/repo"></label>
+      <label>Token<input id="token-input" type="password" placeholder="github_pat_…" autocomplete="off"></label>
+      <div class="dialog-actions">
+        <button value="cancel" class="link-btn">Cancel</button>
+        <button id="settings-save" value="save" class="primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
