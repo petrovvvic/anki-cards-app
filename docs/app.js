@@ -102,13 +102,21 @@ const lastOf = (cards) => cards.reduce((m, c) => Math.max(m, progress.cards[c.id
 function saveLocal() { localStorage.setItem(LS_PROGRESS, JSON.stringify(progress)); }
 function loadLocal() {
   try { const p = JSON.parse(localStorage.getItem(LS_PROGRESS)); if (p?.cards) progress = p; } catch {}
+  backfillDays();
+}
+function backfillDays() {
+  if (progress.days && Object.keys(progress.days).length) return;
+  progress.days = {};
+  for (const s of Object.values(progress.cards)) if (s.last) { const k = dayKey(s.last); progress.days[k] = (progress.days[k] || 0) + 1; }
 }
 function mergeProgress(a, b) {
   const cards = { ...a.cards };
   for (const [id, s] of Object.entries(b.cards || {})) {
     if (!cards[id] || (s.last || 0) > (cards[id].last || 0)) cards[id] = s;
   }
-  return { cards, updatedAt: Math.max(a.updatedAt || 0, b.updatedAt || 0) };
+  const days = { ...(a.days || {}) };
+  for (const [d, n] of Object.entries(b.days || {})) days[d] = Math.max(days[d] || 0, n);
+  return { cards, days, updatedAt: Math.max(a.updatedAt || 0, b.updatedAt || 0) };
 }
 function defaultRepo() {
   const m = location.hostname.match(/^([^.]+)\.github\.io$/);
@@ -183,56 +191,137 @@ function groupBy(arr, key) {
   for (const x of arr) { const k = x[key]; if (!m.has(k)) m.set(k, []); m.get(k).push(x); }
   return m;
 }
+const MATURE_DAYS = 21, NEW_PER_SESSION = 20;
+const DECK_COLORS = ["#4f46e5", "#0d9488", "#e11d48", "#7c3aed", "#0284c7", "#65a30d", "#ea580c"];
+const TOPIC_COLORS = { oil: "#b45309", "natural-gas": "#0284c7", coal: "#44403c" };
+function hashColor(k) { let h = 0; for (const ch of k) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return DECK_COLORS[h % DECK_COLORS.length]; }
+const dayKey = (ts = Date.now()) => { const d = new Date(ts); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+
 function counts(cards) {
   const now = Date.now();
-  return { total: cards.length, due: cards.filter((c) => isDue(c, now)).length, fresh: cards.filter(isNew).length, last: lastOf(cards) };
+  const r = { total: cards.length, due: 0, fresh: 0, learning: 0, known: 0, last: 0 };
+  for (const c of cards) {
+    const s = progress.cards[c.id];
+    if (!s) { r.fresh++; continue; }
+    if (s.due <= now) r.due++;
+    if ((s.ivl || 0) >= MATURE_DAYS) r.known++; else r.learning++;
+    r.last = Math.max(r.last, s.last || 0);
+  }
+  return r;
 }
-function metaLine(c, extra = "") {
-  const parts = [`${c.total} cards`];
-  if (c.fresh) parts.push(`${c.fresh} new`);
-  parts.push(c.last ? `rehearsed ${ago(c.last)}` : "not rehearsed yet");
-  if (extra) parts.push(extra);
-  const stale = c.last && Date.now() - c.last > 7 * DAY;
-  return `<span${stale ? ' class="stale"' : ""}>${parts.map(esc).join(" · ")}</span>`;
+function bar(c, cls = "") {
+  const pct = (n) => (c.total ? (n / c.total) * 100 : 0).toFixed(2);
+  return `<div class="bar ${cls}" title="${c.known} known · ${c.learning} learning · ${c.fresh} new">
+    <span class="k" style="width:${pct(c.known)}%"></span><span class="l" style="width:${pct(c.learning)}%"></span></div>`;
 }
-function row(name, c, filter, extra, cls = "") {
-  return `<div class="row ${cls}">
-    <div class="row-main"><div class="name">${esc(name)}</div><div class="meta">${metaLine(c, extra)}</div></div>
-    <div class="row-side">${c.due ? `<span class="due">${c.due} due</span>` : ""}${studyBtns(filter)}</div>
+function lastText(ts) {
+  if (!ts) return `<span class="muted">Not rehearsed yet</span>`;
+  const stale = Date.now() - ts > 7 * DAY;
+  return `<span class="${stale ? "stale" : "muted"}">Rehearsed ${ago(ts)}</span>`;
+}
+const dueChip = (n) => (n ? `<span class="chip due">${n} due</span>` : "");
+const initials = (s) => s.split(/\s+/).filter((w) => /^[A-Za-zÄÖÜäöü]/.test(w) && !/^(and|und|of)$/i.test(w)).slice(0, 2).map((w) => w[0].toUpperCase()).join("");
+
+function studyBtns(filter, small = false) {
+  const f = esc(JSON.stringify(filter));
+  return `<button data-study="${f}" data-mode="due" class="btn dark${small ? " sm" : ""}">Study</button>
+          <button data-study="${f}" data-mode="all" class="btn${small ? " sm" : ""}">Cram</button>`;
+}
+
+function heatmap() {
+  const weeks = 17, today = new Date(); today.setHours(0, 0, 0, 0);
+  // columns are weeks starting Monday; the last column contains today
+  const start = new Date(today);
+  const offset = (today.getDay() + 6) % 7; // 0 = Monday
+  start.setDate(today.getDate() - ((weeks - 1) * 7 + offset));
+  const days = progress.days || {};
+  let cells = "";
+  for (let i = 0; i < weeks * 7; i++) {
+    const d = new Date(start); d.setDate(start.getDate() + i);
+    if (d > today) { cells += `<i class="h future"></i>`; continue; }
+    const n = days[dayKey(d)] || 0;
+    const lv = n === 0 ? 0 : n < 10 ? 1 : n < 25 ? 2 : n < 50 ? 3 : 4;
+    cells += `<i class="h l${lv}" title="${d.toLocaleDateString()}: ${n} review${n === 1 ? "" : "s"}"></i>`;
+  }
+  let streak = 0;
+  const d = new Date(today);
+  if (!days[dayKey(d)]) d.setDate(d.getDate() - 1);
+  while (days[dayKey(d)]) { streak++; d.setDate(d.getDate() - 1); }
+  const todayN = days[dayKey()] || 0;
+  return `<div class="activity">
+    <div class="activity-head">
+      <div><div class="k">Streak</div><div class="v">${streak}<small> day${streak === 1 ? "" : "s"}</small></div></div>
+      <div><div class="k">Today</div><div class="v">${todayN}<small> review${todayN === 1 ? "" : "s"}</small></div></div>
+    </div>
+    <div class="heat">${cells}</div>
+    <div class="heat-legend"><span>${weeks} weeks</span><span>Less <i class="h l0"></i><i class="h l1"></i><i class="h l2"></i><i class="h l3"></i><i class="h l4"></i> More</span></div>
   </div>`;
 }
+
 function renderHome() {
   show("home");
   const all = counts(data.cards);
-  const deckCount = new Set(data.cards.map((c) => c.deck)).size;
+  const decks = groupBy(data.cards, "deck");
+  const sessionSize = all.due + Math.min(all.fresh, NEW_PER_SESSION);
   const headline = !data.cards.length ? "No cards yet."
-    : all.due ? `${all.due} card${all.due === 1 ? "" : "s"} due.`
-    : all.fresh ? "Nothing due. Time to learn something new."
-    : "All caught up.";
-  $("#summary").innerHTML = `
-    <h1>${headline}</h1>
-    <p class="lede">${all.last ? `Last rehearsal ${ago(all.last)}.` : "You haven't rehearsed yet."} ${all.total} cards across ${deckCount} deck${deckCount === 1 ? "" : "s"}.</p>
-    <div class="stats">${[[all.due, "Due"], [all.fresh, "New"], [all.total, "Total"], [ago(all.last), "Last rehearsal"]]
-      .map(([v, l]) => `<div class="stat"><div class="l">${l}</div><div class="v">${v}</div></div>`).join("")}</div>`;
+    : all.due ? `${all.due} card${all.due === 1 ? "" : "s"} due today.`
+    : all.fresh ? "Nothing due. Learn something new." : "All caught up.";
+  const date = new Date().toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" });
 
-  const decksEl = $("#decks");
+  $("#summary").innerHTML = `
+    <div class="hero">
+      <div class="hero-main">
+        <div class="eyebrow">${esc(date)}</div>
+        <h1>${headline}</h1>
+        <p class="lede">${all.last ? `Last rehearsal ${ago(all.last)}.` : "You haven't rehearsed yet."}
+          ${all.total} cards across ${decks.size} deck${decks.size === 1 ? "" : "s"}.</p>
+        ${sessionSize ? `<button class="btn dark lg" data-study='{"all":true}' data-mode="due">Start today's session <span class="pill">${sessionSize}</span></button>` : ""}
+      </div>
+      ${heatmap()}
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="l"><i style="background:var(--due)"></i>Due</div><div class="v">${all.due}</div></div>
+      <div class="stat"><div class="l"><i style="background:var(--new)"></i>New</div><div class="v">${all.fresh}</div></div>
+      <div class="stat"><div class="l"><i style="background:var(--learning)"></i>Learning</div><div class="v">${all.learning}</div></div>
+      <div class="stat"><div class="l"><i style="background:var(--known)"></i>Known</div><div class="v">${all.known}</div></div>
+    </div>`;
+
+  const el = $("#decks");
   if (!data.cards.length) {
-    decksEl.innerHTML = `<p class="lede">Finish a chapter and ask Claude to make cards, then run <code>scripts/publish.sh</code>.</p>`;
+    el.innerHTML = `<p class="lede">Finish a chapter and ask Claude to make cards, then run <code>scripts/publish.sh</code>.</p>`;
     return;
   }
-  let html = renderTopics(), first = true;
-  for (const [deck, cards] of groupBy(data.cards, "deck")) {
-    html += `<section class="group"><div class="label">${first ? "Decks" : "&nbsp;"}</div><div class="list">`; first = false;
-    html += row(deck, counts(cards), { deck }, "", "row-head");
-    for (const [chapter, chCards] of groupBy(cards, "chapter")) {
-      html += row(chapter, counts(chCards), { deck, chapter }, chCards[0].source || "");
-    }
-    html += `</div></section>`;
-  }
-  decksEl.innerHTML = html;
+  el.innerHTML = renderTopics() + `
+    <section class="group">
+      <div class="section-head"><h2>Decks</h2><span class="muted">${decks.size} decks · ${all.total} cards</span></div>
+      <div class="grid">${[...decks].map(([deck, cards], i) => deckTile(deck, cards, DECK_COLORS[i % DECK_COLORS.length])).join("")}</div>
+    </section>`;
+}
+function deckTile(deck, cards, color) {
+  const c = counts(cards);
+  const chapters = [...groupBy(cards, "chapter")];
+  return `<article class="tile" style="--c:${color}">
+    <div class="tile-top">
+      <span class="badge">${esc(initials(deck) || deck[0])}</span>
+      <div class="tile-title"><h3>${esc(deck)}</h3><div class="muted small">${chapters.length} chapter${chapters.length === 1 ? "" : "s"} · ${c.total} cards</div></div>
+      ${dueChip(c.due)}
+    </div>
+    ${bar(c)}
+    <div class="legend"><span><i class="k"></i>${c.known} known</span><span><i class="l"></i>${c.learning} learning</span><span><i class="n"></i>${c.fresh} new</span></div>
+    <div class="tile-foot"><span class="small">${lastText(c.last)}</span><div class="btns">${studyBtns({ deck })}</div></div>
+    <details class="chapters"><summary>Chapters</summary>
+      ${chapters.map(([ch, chCards]) => {
+        const cc = counts(chCards);
+        return `<div class="ch">
+          <div class="ch-main"><div class="ch-name">${esc(ch)}</div>${bar(cc, "thin")}<div class="small">${lastText(cc.last)}${chCards[0].source ? ` · <span class="muted">${esc(chCards[0].source)}</span>` : ""}</div></div>
+          <div class="ch-side">${dueChip(cc.due)}${studyBtns({ deck, chapter: ch }, true)}</div>
+        </div>`;
+      }).join("")}
+    </details>
+  </article>`;
 }
 const topicName = (t) => { const s = t.replace(/[-_/]+/g, " "); return s[0].toUpperCase() + s.slice(1); };
-const matches = (c, f) => f.topic
+const matches = (c, f) => f.all ? true : f.topic
   ? (c.topics || []).includes(f.topic)
   : c.deck === f.deck && (!f.chapter || c.chapter === f.chapter);
 function renderTopics() {
@@ -242,17 +331,19 @@ function renderTopics() {
     byTopic.get(t).push(c);
   }
   if (!byTopic.size) return "";
-  let html = `<section class="group"><div class="label">Topics <span>Across all decks</span></div><div class="list">`;
-  for (const [t, cards] of [...byTopic].sort((a, b) => b[1].length - a[1].length)) {
+  const tiles = [...byTopic].sort((a, b) => b[1].length - a[1].length).map(([t, cards]) => {
+    const c = counts(cards);
     const decks = [...new Set(cards.map((x) => x.deck))];
-    html += row(topicName(t), counts(cards), { topic: t }, decks.join(", "));
-  }
-  return html + `</div></section>`;
-}
-function studyBtns(filter) {
-  const f = esc(JSON.stringify(filter));
-  return `<button data-study="${f}" data-mode="due" class="btn dark">Study</button>
-          <button data-study="${f}" data-mode="all" class="btn">Cram</button>`;
+    return `<article class="tile topic" style="--c:${TOPIC_COLORS[t] || hashColor(t)}">
+      <div class="tile-top"><span class="dot"></span><div class="tile-title"><h3>${esc(topicName(t))}</h3>
+        <div class="muted small">${c.total} cards · ${decks.length} deck${decks.length === 1 ? "" : "s"}</div></div>${dueChip(c.due)}</div>
+      ${bar(c)}
+      <div class="tile-foot"><span class="small">${lastText(c.last)}</span><div class="btns">${studyBtns({ topic: t }, true)}</div></div>
+    </article>`;
+  }).join("");
+  return `<section class="group">
+    <div class="section-head"><h2>Topics</h2><span class="muted">One subject across every deck</span></div>
+    <div class="grid three">${tiles}</div></section>`;
 }
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-study]");
@@ -263,14 +354,15 @@ document.addEventListener("click", (e) => {
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function startSession(filter, mode) {
   let cards = data.cards.filter((c) => matches(c, filter));
-  const label = filter.topic ? topicName(filter.topic) : filter.chapter || filter.deck;
+  const label = filter.all ? "today" : filter.topic ? topicName(filter.topic) : filter.chapter || filter.deck;
   if (mode === "due") {
     const now = Date.now();
     const due = cards.filter((c) => isDue(c, now)).sort((a, b) => progress.cards[a.id].due - progress.cards[b.id].due);
-    cards = [...due, ...shuffle(cards.filter(isNew))];
+    const fresh = shuffle(cards.filter(isNew));
+    cards = [...due, ...(filter.all ? fresh.slice(0, NEW_PER_SESSION) : fresh)];
     if (!cards.length) { alertInline(`Nothing due in ${label}. Use "Cram all" to review anyway.`); return; }
   } else shuffle(cards);
-  session = { title: filter.topic ? `Topic · ${label}` : filter.chapter ? `${filter.deck} · ${filter.chapter}` : filter.deck, queue: cards.slice(), total: cards.length, done: 0, reviewed: 0, again: 0 };
+  session = { title: filter.all ? "Today's session" : filter.topic ? `Topic · ${label}` : filter.chapter ? `${filter.deck} · ${filter.chapter}` : filter.deck, queue: cards.slice(), total: cards.length, done: 0, reviewed: 0, again: 0 };
   show("study");
   nextCard();
 }
@@ -287,7 +379,7 @@ function nextCard() {
   $("#study-count").textContent = `${session.queue.length} left`;
   $("#progress-bar").style.width = `${(session.done / session.total) * 100}%`;
   const st = progress.cards[c.id];
-  $("#card-meta").textContent = `${session.title.startsWith("Topic") ? `${c.deck} · ` : ""}${c.chapter} · ${c.type}${st ? ` · last seen ${ago(st.last)}` : " · new"}`;
+  $("#card-meta").textContent = `${/^(Topic|Today)/.test(session.title) ? `${c.deck} · ` : ""}${c.chapter} · ${c.type}${st ? ` · last seen ${ago(st.last)}` : " · new"}`;
   const front = $("#card-front"), back = $("#card-back");
   if (c.type === "cloze") { front.innerHTML = clozeHtml(c.text, c.cloze, false); back.innerHTML = clozeHtml(c.text, c.cloze, true); }
   else { front.innerHTML = md(c.front); back.innerHTML = md(c.back); }
@@ -314,6 +406,8 @@ function rate(r) {
   if (!session?.revealed) return;
   const c = session.queue.shift();
   progress.cards[c.id] = schedule(progress.cards[c.id], r);
+  progress.days = progress.days || {};
+  progress.days[dayKey()] = (progress.days[dayKey()] || 0) + 1;
   saveLocal(); schedulePush();
   session.reviewed++;
   if (r === 1) { session.again++; session.queue.splice(Math.min(3, session.queue.length), 0, c); }
