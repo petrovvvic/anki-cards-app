@@ -1,5 +1,2033 @@
 {
- "generatedAt": "2026-12-10T17:17:07.894Z",
- "files": [],
- "cards": []
+ "generatedAt": "2026-12-10T17:21:49.318Z",
+ "files": [
+  {
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md",
+   "created": "2026-12-10"
+  },
+  {
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md",
+   "created": "2026-12-10"
+  },
+  {
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md",
+   "created": "2026-12-10"
+  },
+  {
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md",
+   "created": "2026-12-10"
+  },
+  {
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md",
+   "created": "2026-12-10"
+  },
+  {
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md",
+   "created": "2026-12-10"
+  },
+  {
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md",
+   "created": "2026-12-10"
+  },
+  {
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md",
+   "created": "2026-12-10"
+  }
+ ],
+ "cards": [
+  {
+   "id": "c2de7a03a51e",
+   "type": "basic",
+   "front": "Definition Energie (Max Planck)",
+   "back": "Energie ist die Fähigkeit eines materiellen Systems, äußere Wirkungen hervorzubringen",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "6f054ca2fbe6",
+   "type": "basic",
+   "front": "Energie-Definition (UBA)",
+   "back": "Die Menge von Arbeit, die ein physisches System verrichten kann.",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "31090f7f9929",
+   "type": "basic",
+   "front": "Unterschied gespeicherte Energie vs. Prozessenergie",
+   "back": "Gespeicherte Energie ist im System enthalten (z. B. chemisch), Prozessenergie (z. B. Wärme, Strahlung) wird über Systemgrenzen hinweg ausgetauscht.",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "1ee0d944d47d",
+   "type": "basic",
+   "front": "Formel Leistung *P*",
+   "back": "Leistung = Arbeit / Zeit  →  *P = W / t*",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "6959c26729f3",
+   "type": "basic",
+   "front": "Wie viel Strom wird in Deutschland pro Jahr verbraucht?",
+   "back": "565 TWh",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "96c0f8e8a2f9",
+   "type": "basic",
+   "front": "Definition Natürliche Rohstoffe (Primärrohstoffe)",
+   "back": "Teil der Ressourcen, die aus der Natur gewonnen werden, um sie für Nutzung/Verarbeitung verfügbar zu machen",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "e5bb71e8c2bc",
+   "type": "basic",
+   "front": "Definition Natürliche Ressourcen",
+   "back": "Bestandteile der Natur, die direkt/indirekt für menschliche Zwecke (Quelle oder Senke) nutzbar sind",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "0b0e94a21d7c",
+   "type": "multiline",
+   "front": "es gibt primärenergieverbrauch und endenergieverbrauch. was ist der unteschied zwischen diesen begriffen? welcher verbrauch ist größer? warum?",
+   "back": "1) primärenergieverbrauch => der verbrauch von primärenergieträgern. er ist größer durch umwandlungsverluste. etwa 2959 TWh in Dt\n2)endenergieverbrauch => der verbrauch der energie, die man quasi selbst konsumiert. etwa 2250 twh in dt",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "3420cd565407",
+   "type": "multiline",
+   "front": "Was versteht man unter einem energiemix. aus welchen bestandteilen besteht dieser mix? wie shiften sich die verhältnisse in nächsten 40 jahren",
+   "back": "unter einem energiemix versteht man den cocktail der primärenergieträger, die eingesetzt werden für jeweilige einheit sei es staat oder die ganze welt. heute sieht der energiemix so aus:\n31% = erdöl\n25% = erdgas\n25% = kohle\n15% = erneubaren energiequellen\nin zukunft ist damit zu rechnen, dass etwa 50% mit erdgas und erdöl, etwa 25% prozent mit kohle, und 25 % mit ee",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "61ac5e4e02a0",
+   "type": "multiline",
+   "front": "wie ist der gesamt energieverbrauch deutschlang ausgelegt(für welche bereiche eingsetzt)? was ist die aufteilung der deckung für den energieverbrauch?",
+   "back": "der energieverbrauch in deutschland wird für folgende anwendungsfelder eingesetzt:\n- industrie 624 twh bzw 27,5%\n- haushalte 632 twh bzw 27,9%\n- verkehr 698 twh bzw 30,8%\n- GHD 314 twh bzw 14%\ndie deckung sieht folgendermaßen aus:\n- 80% fossile et\n- 20% ee",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "6b73e35531d0",
+   "type": "multiline",
+   "front": "**Rolle**\nDer weltweit wichtigste Energieträger und wird es auch in der näher Zukunft bleiben:\n- 31% des gesamten Energieverbrauchs geht auf diesen energieträger zurürck\n**DE**\nDeutschlands Versorgung mit Öl wird zu 57% durch Russland, USA, Kasachstan, UK\n**Energiegehalt**\n- Energiegehalt: 42 MJ/kg\n- CO2 Ausstoß: 80 g CO2/MJ\n- bzw. 3000 g CO2/l\n**Einsatzbereiche**\nEröl dient hauptsächlich der bereitstellung der mechanischen Kraft im Verkehr + Wärme in Gebäudesektor. Außerdem als nicht-energetischer Rohstoff in Chemieindustrie nutzbar.",
+   "back": "steckbrif erdöl: rolle bzw perspektiven, stand de, energiegehalt, einsatzbereich",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "49d5d501e405",
+   "type": "multiline",
+   "front": "**Beispiele**\n- Windenergie\n- Photovoltaik\n- Biomasse\n- Wasserenergie\n**Rolle**\nEtwa 14% der weltweiten Energieversorgung durch EE gedeckt (überwiegend Wasser und Biomasse)\n**DE**\nIn DE wird  die Hälfte bzw. 50,6% des erzeugten Stroms durch EE verursacht. EE dienen überwiegend der Bereitstellung von Strom.\n**CO2 Ausstoß**\n- Photovoltaik: 15,3 g CO2/MJ\n- Wind onshore: 2,43 g CO2/MJ\n- Wind offshore: 1,17 g CO2/MJ\n- Wasserkraft: 0,75 g CO2/MJ",
+   "back": "steckbrief ee: rolle bzw perspektiven, stand de",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "952d23d55779",
+   "type": "multiline",
+   "front": "Primärenergie vs. Endenergie: Was ist der Unterschied?",
+   "back": "**Primärenergie**: Energie in ihrer ursprünglichen Form (Rohstoffe wie Öl, Kohle, Gas).\n**Endenergie**: Energie, die nach Umwandlung und Transport beim Verbraucher ankommt.",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "ebb61cea7b07",
+   "type": "basic",
+   "front": "Welcher ist größer – Primär- oder Endenergieverbrauch? Warum?",
+   "back": "**Primärenergieverbrauch**, wegen Umwandlungs- und Transportverlusten.",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "23e515110426",
+   "type": "cloze",
+   "text": "Deutschland: Primärenergieverbrauch ≈ ==2.959 TWh==, Endenergieverbrauch ≈ ==2.250 TWh==",
+   "cloze": 0,
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "78be975d9db2",
+   "type": "cloze",
+   "text": "Deutschland: Primärenergieverbrauch ≈ ==2.959 TWh==, Endenergieverbrauch ≈ ==2.250 TWh==",
+   "cloze": 1,
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "f8d9c40da93f",
+   "type": "basic",
+   "front": "Was ist ein Energiemix?",
+   "back": "Die Zusammensetzung der Primärenergieträger, die eine Einheit (Staat oder Welt) einsetzt.",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "fff72532cfe7",
+   "type": "basic",
+   "front": "Wie verschiebt sich der Energiemix in den nächsten ~40 Jahren (Prognose)?",
+   "back": "Öl + Gas ≈ 50 %, Kohle ≈ 25 %, Erneuerbare ≈ 25 %",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "bc1141debfc9",
+   "type": "cloze",
+   "text": "Endenergieverbrauch DE nach Sektoren: Verkehr ==30,8 %== · Haushalte ==27,9 %== · Industrie ==27,5 %== · GHD ==14 %==\n💡 Verkehr 698 · Haushalte 632 · Industrie 624 · GHD 314 TWh",
+   "cloze": 0,
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "cb5ae77fb7b5",
+   "type": "cloze",
+   "text": "Endenergieverbrauch DE nach Sektoren: Verkehr ==30,8 %== · Haushalte ==27,9 %== · Industrie ==27,5 %== · GHD ==14 %==\n💡 Verkehr 698 · Haushalte 632 · Industrie 624 · GHD 314 TWh",
+   "cloze": 1,
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "7454a2d63e6c",
+   "type": "cloze",
+   "text": "Endenergieverbrauch DE nach Sektoren: Verkehr ==30,8 %== · Haushalte ==27,9 %== · Industrie ==27,5 %== · GHD ==14 %==\n💡 Verkehr 698 · Haushalte 632 · Industrie 624 · GHD 314 TWh",
+   "cloze": 2,
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "867a942cad7e",
+   "type": "cloze",
+   "text": "Endenergieverbrauch DE nach Sektoren: Verkehr ==30,8 %== · Haushalte ==27,9 %== · Industrie ==27,5 %== · GHD ==14 %==\n💡 Verkehr 698 · Haushalte 632 · Industrie 624 · GHD 314 TWh",
+   "cloze": 3,
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "c8568fcee826",
+   "type": "basic",
+   "front": "Welcher Sektor hat in Deutschland den größten Endenergieverbrauch?",
+   "back": "**Verkehr** (≈ 30,8 %, 698 TWh)",
+   "deck": "Energie",
+   "chapter": "01 Grundlagen und Verbrauch",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/01 Grundlagen und Verbrauch.md"
+  },
+  {
+   "id": "d1aa10596607",
+   "type": "multiline",
+   "front": "steckbrif erdöl: rolle bzw perspektiven, stand de, energiegehalt, einsatzbereich",
+   "back": "**Rolle**\nDer weltweit wichtigste Energieträger und wird es auch in der näher Zukunft bleiben:\n- 31% des gesamten Energieverbrauchs geht auf diesen energieträger zurürck\n**DE**\nDeutschlands Versorgung mit Öl wird zu 57% durch Russland, USA, Kasachstan, UK\n**Energiegehalt**\n- Energiegehalt: 42 MJ/kg\n- CO2 Ausstoß: 80 g CO2/MJ\n- bzw. 3000 g CO2/l\n**Einsatzbereiche**\nEröl dient hauptsächlich der bereitstellung der mechanischen Kraft im Verkehr + Wärme in Gebäudesektor. Außerdem als nicht-energetischer Rohstoff in Chemieindustrie nutzbar.",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "8b1c2839fb66",
+   "type": "multiline",
+   "front": "steckbrif erdgas: rolle bzw perspektiven, stand de",
+   "back": "**Rolle**\nEin wichtiger Energieträger, etwa 25% Prozent des Konsums. Außerdem noch über Jahrzehnte erschöpfbar. Wird als in gasform oder LNG transportiert.\n**DE**\nDeutschlands Versorgung mit Erdgas wird durch Russland, Norwegen, US\n**Energiegehalt**\n- Energiegehalt: 40-50 MJ/kg bzw 40 mj/m^3\n- CO2 Ausstoß: 56 g CO2/MJ bzw.\n- 1777g CO2/m^3\n**Einsatzbereiche**\n Erdgas dient der Bereitstellung von Wärme in der Industrie und im Gebäudesektor, aber auch Stromerzeugung in Gaskraftwerken",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "37b50283b030",
+   "type": "multiline",
+   "front": "**Rolle**\nEin wichtiger Energieträger, etwa 25% Prozent des Konsums. Außerdem noch über Jahrzehnte erschöpfbar. Wird als in gasform oder LNG transportiert.\n**DE**\nDeutschlands Versorgung mit Erdgas wird durch Russland, Norwegen, US\n**Energiegehalt**\n- Energiegehalt: 40-50 MJ/kg bzw 40 mj/m^3\n- CO2 Ausstoß: 56 g CO2/MJ bzw.\n- 1777g CO2/m^3\n**Einsatzbereiche**\n Erdgas dient der Bereitstellung von Wärme in der Industrie und im Gebäudesektor, aber auch Stromerzeugung in Gaskraftwerken",
+   "back": "steckbrif erdgas: rolle bzw perspektiven, stand de",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "90805413e91d",
+   "type": "multiline",
+   "front": "steckbrief ee: rolle bzw perspektiven, stand de",
+   "back": "**Beispiele**\n- Windenergie\n- Photovoltaik\n- Biomasse\n- Wasserenergie\n**Rolle**\nEtwa 14% der weltweiten Energieversorgung durch EE gedeckt (überwiegend Wasser und Biomasse)\n**DE**\nIn DE wird  die Hälfte bzw. 50,6% des erzeugten Stroms durch EE verursacht. EE dienen überwiegend der Bereitstellung von Strom.\n**CO2 Ausstoß**\n- Photovoltaik: 15,3 g CO2/MJ\n- Wind onshore: 2,43 g CO2/MJ\n- Wind offshore: 1,17 g CO2/MJ\n- Wasserkraft: 0,75 g CO2/MJ",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "c5471153c99d",
+   "type": "multiline",
+   "front": "steckbrif kernenergie: rolle bzw perspektiven, stand de",
+   "back": "**Rolle**\nAus geologischer Sicht sind keine Engpässe zu merken in nächsten Jahrzehnten. Kasachstan hat etwa 50% des Uranmarkts.\n**DE und in der Welt**\nDurch Gesetz keine Atomkraftwerke im Einsatz. Durch Fukushima und andere politische Einflüsse. Etwa 57 heute im Bau und 38 davon in Asien\n**Energiegehalt**\n- Keine CO2 Ausstöße direkt, indirekt 2-16g CO2/J\n**Einsatzbereiche**\nHauptsächlich dient die Kernenergie der Stromerzeugung.",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "3ccb702fef49",
+   "type": "multiline",
+   "front": "**Rolle**\nAus geologischer Sicht sind keine Engpässe zu merken in nächsten Jahrzehnten. Kasachstan hat etwa 50% des Uranmarkts.\n**DE und in der Welt**\nDurch Gesetz keine Atomkraftwerke im Einsatz. Durch Fukushima und andere politische Einflüsse. Etwa 57 heute im Bau und 38 davon in Asien\n**Energiegehalt**\n- Keine CO2 Ausstöße direkt, indirekt 2-16g CO2/J\n**Einsatzbereiche**\nHauptsächlich dient die Kernenergie der Stromerzeugung.",
+   "back": "steckbrif kernenergie: rolle bzw perspektiven, stand de",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "61c42324f453",
+   "type": "multiline",
+   "front": "steckbrif kohle: rolle bzw perspektiven, stand de",
+   "back": "**Rolle**\nAus rohstoffgeologischer Sicht reichen die Vorräte an diese resourcce noch für mehrere Jahrzente. Sie wird eine wichtige Rolle in der Energieversorgung auch in Zukunftspielen\n**DE**\nDeutschlands Versorgung mit _: inland für die braun_ und andere länder\n**Energiegehalt**\nBraunkohle:\n- Energiegehalt: 19 MJ/kg\n- CO2 Ausstoß: 111 g CO2/MJ\n- bzw. 952 g CO2/kg\nSteinkohle wird international gehandelt:\n- Energiegehalt: 31 MJ/kg\n- CO2 Ausstoß: 93g CO2/MJ\n- bzw. 2756g CO2/kg\n**Einsatzbereiche**\n_ nutzt man hauptächlich zur Erzeugnung von Strom bzw. Bereitstellung von Wärme.",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "eacd040b7f7d",
+   "type": "multiline",
+   "front": "**Rolle**\nAus rohstoffgeologischer Sicht reichen die Vorräte an diese resourcce noch für mehrere Jahrzente. Sie wird eine wichtige Rolle in der Energieversorgung auch in Zukunftspielen\n**DE**\nDeutschlands Versorgung mit _: inland für die braun_ und andere länder\n**Energiegehalt**\nBraunkohle:\n- Energiegehalt: 19 MJ/kg\n- CO2 Ausstoß: 111 g CO2/MJ\n- bzw. 952 g CO2/kg\nSteinkohle wird international gehandelt:\n- Energiegehalt: 31 MJ/kg\n- CO2 Ausstoß: 93g CO2/MJ\n- bzw. 2756g CO2/kg\n**Einsatzbereiche**\n_ nutzt man hauptächlich zur Erzeugnung von Strom bzw. Bereitstellung von Wärme.",
+   "back": "steckbrif kohle: rolle bzw perspektiven, stand de",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "847a6df41d07",
+   "type": "cloze",
+   "text": "Weltweiter Energiemix heute: Erdöl ==31 %== · Erdgas ==25 %== · Kohle ==25 %== · Erneuerbare ==15 %==",
+   "cloze": 0,
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "5eabd06a019d",
+   "type": "cloze",
+   "text": "Weltweiter Energiemix heute: Erdöl ==31 %== · Erdgas ==25 %== · Kohle ==25 %== · Erneuerbare ==15 %==",
+   "cloze": 1,
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "a9169e9d87c8",
+   "type": "cloze",
+   "text": "Weltweiter Energiemix heute: Erdöl ==31 %== · Erdgas ==25 %== · Kohle ==25 %== · Erneuerbare ==15 %==",
+   "cloze": 2,
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "e63638656ac0",
+   "type": "cloze",
+   "text": "Weltweiter Energiemix heute: Erdöl ==31 %== · Erdgas ==25 %== · Kohle ==25 %== · Erneuerbare ==15 %==",
+   "cloze": 3,
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "caa9ae2fccf7",
+   "type": "basic",
+   "front": "Wie wird der Energieverbrauch in Deutschland gedeckt (fossil vs. erneuerbar)?",
+   "back": "≈ 80 % fossile Energieträger, ≈ 20 % Erneuerbare",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "2704564e8e1b",
+   "type": "basic",
+   "front": "Erdöl: Anteil am weltweiten Energieverbrauch?",
+   "back": "≈ **31 %**, der wichtigste Energieträger der Welt",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "48a7cd2c95a6",
+   "type": "basic",
+   "front": "Erdöl: Energiegehalt?",
+   "back": "**42 MJ/kg**",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "579d5a2f28f8",
+   "type": "basic",
+   "front": "Erdöl: CO₂-Ausstoß pro MJ?",
+   "back": "**80 g CO₂/MJ** (≈ 3 kg CO₂ pro Liter)",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "d65218f11a73",
+   "type": "basic",
+   "front": "Erdöl: Wofür wird es hauptsächlich eingesetzt?",
+   "back": "Mechanische Kraft im **Verkehr**, Wärme im **Gebäudesektor**; nicht-energetisch als Rohstoff in der **Chemie**",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "c9b0c82a02ad",
+   "type": "basic",
+   "front": "Erdöl: Woher kommt die Versorgung Deutschlands?",
+   "back": "≈ 57 % aus Russland, USA, Kasachstan und UK (laut Vorlesung)",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "a103b73c150a",
+   "type": "basic",
+   "front": "Erdgas: Anteil am weltweiten Energieverbrauch?",
+   "back": "≈ **25 %**",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "628a85c20657",
+   "type": "basic",
+   "front": "Erdgas: In welchen Formen wird es transportiert?",
+   "back": "Gasförmig (Pipeline) oder verflüssigt als **LNG**",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "b64d7dde998c",
+   "type": "basic",
+   "front": "Erdgas: CO₂-Ausstoß pro MJ?",
+   "back": "**56 g CO₂/MJ**, deutlich weniger als Öl (80) und Kohle (93–111)",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "a083999348d8",
+   "type": "basic",
+   "front": "Erdgas: Energiegehalt?",
+   "back": "≈ **40 MJ/m³** (40–50 MJ/kg)",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "334fc18127e6",
+   "type": "basic",
+   "front": "Erdgas: Wofür wird es eingesetzt?",
+   "back": "Wärme in **Industrie** und **Gebäuden**, Stromerzeugung in **Gaskraftwerken**",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "2ed3da87e12e",
+   "type": "basic",
+   "front": "Erdgas: Wichtigste Lieferländer für Deutschland?",
+   "back": "Russland, Norwegen, USA (laut Vorlesung)",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "5d848436eef9",
+   "type": "basic",
+   "front": "Nenne die 4 wichtigsten erneuerbaren Energiequellen.",
+   "back": "Wind · Photovoltaik · Biomasse · Wasserkraft",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "f67184d8e96b",
+   "type": "basic",
+   "front": "Erneuerbare: Anteil an der weltweiten Energieversorgung?",
+   "back": "≈ **14 %**, überwiegend Wasserkraft und Biomasse",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "8c5513bd2dcd",
+   "type": "basic",
+   "front": "Erneuerbare: Anteil an der Stromerzeugung in Deutschland?",
+   "back": "≈ **50,6 %**, also etwa die Hälfte. Erneuerbare liefern überwiegend Strom.",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "5ecd5a62f987",
+   "type": "basic",
+   "front": "CO₂-Ausstoß der Erneuerbaren: Reihenfolge von hoch nach niedrig?",
+   "back": "Photovoltaik 15,3 > Wind onshore 2,43 > Wind offshore 1,17 > Wasserkraft 0,75 (g CO₂/MJ)",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "3e0164c0b59f",
+   "type": "basic",
+   "front": "Kernenergie: Welches Land dominiert den Uranmarkt?",
+   "back": "**Kasachstan** (≈ 50 %)",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "a049252d45f6",
+   "type": "basic",
+   "front": "Kernenergie: Status in Deutschland?",
+   "back": "Keine Kernkraftwerke mehr in Betrieb: gesetzlicher Ausstieg, beschleunigt nach Fukushima",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "5c85db971f24",
+   "type": "basic",
+   "front": "Kernenergie: Wie viele Reaktoren sind weltweit im Bau, und wo?",
+   "back": "≈ **57**, davon **38 in Asien**",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "87564a156401",
+   "type": "basic",
+   "front": "Kernenergie: Hauptsächlicher Einsatz und CO₂-Bilanz?",
+   "back": "**Stromerzeugung**. Keine direkten CO₂-Emissionen, nur indirekte (Bau, Brennstoff).",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "876ddc351a75",
+   "type": "cloze",
+   "text": "Energiegehalt: Braunkohle ==19 MJ/kg== · Steinkohle ==31 MJ/kg==",
+   "cloze": 0,
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "873f8b09c4d6",
+   "type": "cloze",
+   "text": "Energiegehalt: Braunkohle ==19 MJ/kg== · Steinkohle ==31 MJ/kg==",
+   "cloze": 1,
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "0838dcae552d",
+   "type": "cloze",
+   "text": "CO₂-Ausstoß: Braunkohle ==111 g CO₂/MJ== · Steinkohle ==93 g CO₂/MJ==\n💡 Braunkohle ist der CO₂-intensivste Energieträger.",
+   "cloze": 0,
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "49d1a43e2a04",
+   "type": "cloze",
+   "text": "CO₂-Ausstoß: Braunkohle ==111 g CO₂/MJ== · Steinkohle ==93 g CO₂/MJ==\n💡 Braunkohle ist der CO₂-intensivste Energieträger.",
+   "cloze": 1,
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "bc1e09bf6752",
+   "type": "basic",
+   "front": "Braunkohle vs. Steinkohle: Woher kommt sie für Deutschland?",
+   "back": "**Braunkohle** aus dem Inland, **Steinkohle** wird international gehandelt",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "aad4ab18ef67",
+   "type": "basic",
+   "front": "Kohle: Einsatz und Reichweite der Vorräte?",
+   "back": "Strom- und Wärmeerzeugung; Vorräte reichen noch mehrere Jahrzehnte",
+   "deck": "Energie",
+   "chapter": "02 Energieträger",
+   "source": "",
+   "file": "Flashcards/Energy/Energie/02 Energieträger.md"
+  },
+  {
+   "id": "ccecb251828d",
+   "type": "basic",
+   "front": "What is **a financial market**?",
+   "back": "A place where assets are valued, bought and sold. Main types: **equity, currency (FX), bond, commodity and options** markets.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "41e417bc662a",
+   "type": "basic",
+   "front": "Why does **a financial market** matter?",
+   "back": "They are deeply integrated with the economy, so they are driven by **macro conditions** (GDP, inflation, unemployment, confidence, housing). A healthy, growing economy generally means growing companies and rising asset values.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "2c56a4fbd9a9",
+   "type": "multiline",
+   "front": "What is **GDP**?",
+   "back": "The total value of all goods and services produced in a country over a period (usually a year).\n*GDP = C + I + G + NX*",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "d4c370ab5b83",
+   "type": "basic",
+   "front": "Why does **GDP** matter?",
+   "back": "It measures the **size of the economy**, and its growth shows the direction. It is published **last**, so markets use the other indicators to anticipate it.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "d9a92ce590f0",
+   "type": "basic",
+   "front": "What is **real vs. nominal GDP growth**?",
+   "back": "Year-on-year change in GDP. **Nominal** includes inflation; **real** removes inflation and shows the true change in output.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "f95a0a6ff4b5",
+   "type": "basic",
+   "front": "Why does **real vs. nominal GDP growth** matter?",
+   "back": "Real growth is what matters: negative real growth = contraction (recession). Developed economies target ≈ 2–3.5% real growth, emerging ones need ≈ 4–6%.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "fb1e02183e5e",
+   "type": "basic",
+   "front": "What is **inflation**?",
+   "back": "A general rise in prices that reduces the purchasing power of money. It is measured by the price change of a fixed basket of goods (e.g. CPI).",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "3a6845806c99",
+   "type": "basic",
+   "front": "Why does **inflation** matter?",
+   "back": "One of the most important indicators. Most developed countries target **2%**. It drives central-bank rates, so it moves **every** market, and it is the biggest enemy of bonds.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "4b3d06a18481",
+   "type": "basic",
+   "front": "What is **the unemployment rate**?",
+   "back": "The share of the labour force that is unemployed.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "a74ca31325d3",
+   "type": "basic",
+   "front": "Why does **the unemployment rate** matter?",
+   "back": "It shows how strong business activity is: fewer jobs → less income → less spending → lower GDP. ≈ 4% is healthy, and the **direction** matters more than the level.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "b7456253b662",
+   "type": "basic",
+   "front": "What is **business confidence**?",
+   "back": "Surveys of how confident businesses feel about the business environment. US: **PMI** (Purchasing Managers' Index); Germany: **ifo Business Climate**.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "f01cc5459f4b",
+   "type": "basic",
+   "front": "Why does **business confidence** matter?",
+   "back": "A **leading** indicator: firms cut orders and investment before output falls. PMI above 50 = expansion, below 50 = contraction.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "ba0a69647968",
+   "type": "basic",
+   "front": "What is **housing starts**?",
+   "back": "The number of new residential buildings started, usually compared year on year.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "b38216ecca01",
+   "type": "basic",
+   "front": "Why does **housing starts** matter?",
+   "back": "A **leading** indicator. It is especially important in the US, where the economy is consumer-driven and mortgages are tied to the 10y Treasury yield.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "b4e13a805faf",
+   "type": "basic",
+   "front": "What is **a trade deficit**?",
+   "back": "When a country's imports exceed its exports (negative net exports), e.g. the US.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "1f746caee9b5",
+   "type": "basic",
+   "front": "Why does **a trade deficit** matter?",
+   "back": "Net exports are part of GDP, so a deficit lowers GDP. Trade flows also affect demand for the currency.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "bc60fc61a578",
+   "type": "cloze",
+   "text": "GDP = ==Consumer spending== + ==Investment== + ==Government spending== + ==Net exports==",
+   "cloze": 0,
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "604aadc0992f",
+   "type": "cloze",
+   "text": "GDP = ==Consumer spending== + ==Investment== + ==Government spending== + ==Net exports==",
+   "cloze": 1,
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "ce3c8ae13d0e",
+   "type": "cloze",
+   "text": "GDP = ==Consumer spending== + ==Investment== + ==Government spending== + ==Net exports==",
+   "cloze": 2,
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "c8f004771efc",
+   "type": "cloze",
+   "text": "GDP = ==Consumer spending== + ==Investment== + ==Government spending== + ==Net exports==",
+   "cloze": 3,
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "6291957ce017",
+   "type": "basic",
+   "front": "Roughly what share of US GDP is consumer spending, and what does that imply?",
+   "back": "≈ **70%**. The US economy is consumer-driven, so jobs, housing and borrowing costs matter a lot for it.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "c637d38c8096",
+   "type": "basic",
+   "front": "Common rule-of-thumb definition of a recession?",
+   "back": "**Two consecutive quarters** of negative real GDP growth.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "49b8783a075b",
+   "type": "cloze",
+   "text": "Three causes of inflation: ==demand-pull== (demand > supply), ==cost-push== (raw-material costs rise), ==built-in== (wage–price spiral)",
+   "cloze": 0,
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "76863fb2e868",
+   "type": "cloze",
+   "text": "Three causes of inflation: ==demand-pull== (demand > supply), ==cost-push== (raw-material costs rise), ==built-in== (wage–price spiral)",
+   "cloze": 1,
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "762e8d9862b1",
+   "type": "cloze",
+   "text": "Three causes of inflation: ==demand-pull== (demand > supply), ==cost-push== (raw-material costs rise), ==built-in== (wage–price spiral)",
+   "cloze": 2,
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "913b0b9b42a1",
+   "type": "basic",
+   "front": "Why is gasoline weighted more heavily in the US CPI basket than in Germany's?",
+   "back": "The basket mirrors household habits: Americans **drive much more**, so fuel is a bigger share of their spending.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "4b563ade8644",
+   "type": "multiline",
+   "front": "Main US inflation measures, and how often are they published?",
+   "back": "**CPI** (monthly) and **PCE** (monthly, later; the Fed's preferred measure). Germany: *Verbraucherpreisindex*.\n💡 ⚠ My note said 'quarterly'; US CPI is monthly.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "cfd26e4b51b0",
+   "type": "basic",
+   "front": "What PMI level separates expansion from contraction?",
+   "back": "**50**: above = expansion/optimism, below = contraction.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "4c57b0a7723b",
+   "type": "multiline",
+   "front": "Rank as leading → lagging: unemployment, PMI, GDP, housing starts.",
+   "back": "**Housing starts → PMI → GDP → unemployment**. Unemployment keeps rising even after the turn.\n💡 See Case C01.",
+   "deck": "Financial Markets",
+   "chapter": "01 Markets and Macroeconomic Indicators",
+   "source": "Gross Domestic Product",
+   "file": "Flashcards/Finance/Financial Markets/01 Markets and Macroeconomic Indicators.md"
+  },
+  {
+   "id": "7a6fcdef1963",
+   "type": "basic",
+   "front": "What is **a currency**?",
+   "back": "A form of money used in a defined area (a country or a union such as the EU), issued by its central bank.",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "180f669d2661",
+   "type": "basic",
+   "front": "Why does **a currency** matter?",
+   "back": "It works as a medium of exchange, a unit of account and a store of value, but only as long as people trust that it **keeps its value** (low inflation).",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "c1e2fff8d2ef",
+   "type": "basic",
+   "front": "What is **the currency (FX) market**?",
+   "back": "The market where currencies are traded against each other.",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "4069138dfca6",
+   "type": "basic",
+   "front": "Why does **the currency (FX) market** matter?",
+   "back": "It is the **largest** financial market (≈ $9.6 trillion per day). Equity and bond investors, commodity traders, governments, corporations and retail all need it.",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "038a942da6b8",
+   "type": "basic",
+   "front": "What is **purchasing power parity (PPP)**?",
+   "back": "A comparison of what the same basket of goods costs in different currencies.",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "22e97fa8c023",
+   "type": "basic",
+   "front": "Why does **purchasing power parity (PPP)** matter?",
+   "back": "It gives a long-run 'fair value' anchor for exchange rates and a way to compare living standards across countries.",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "59a2eeb17bc9",
+   "type": "basic",
+   "front": "EUR/USD = 1.13. What does that mean?",
+   "back": "1 **EUR** costs 1.13 **USD**. CR1/CR2 = how much CR2 you pay for 1 unit of CR1.",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "8ab4c0c9b006",
+   "type": "basic",
+   "front": "What type of trade makes up about half of FX volume?",
+   "back": "**Spot** trades: exchanging one currency for another at today's rate.",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "3f2f0be8a261",
+   "type": "basic",
+   "front": "Two primary risks in FX trading?",
+   "back": "**Counterparty risk** (the other side fails to deliver) and **market risk** (the rate moves against you).",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "733099c8f6e4",
+   "type": "cloze",
+   "text": "Exchange-rate regimes: ==floating== (set by the market) · ==fixed== (strictly tied to another currency or commodity) · ==pegged== (anchored with a small band, e.g. DKK)",
+   "cloze": 0,
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "dd904bf8daa0",
+   "type": "cloze",
+   "text": "Exchange-rate regimes: ==floating== (set by the market) · ==fixed== (strictly tied to another currency or commodity) · ==pegged== (anchored with a small band, e.g. DKK)",
+   "cloze": 1,
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "c5fcf0f41d49",
+   "type": "cloze",
+   "text": "Exchange-rate regimes: ==floating== (set by the market) · ==fixed== (strictly tied to another currency or commodity) · ==pegged== (anchored with a small band, e.g. DKK)",
+   "cloze": 2,
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "62d09b4d4438",
+   "type": "basic",
+   "front": "Three categories of currencies by their role in the world economy?",
+   "back": "**Global reserve** (USD) · **major floating** (EUR, JPY, GBP, CHF, CAD) · **emerging** (BRL, RUB, CNY…, lower liquidity)",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "96bc85abd670",
+   "type": "multiline",
+   "front": "Which type of country wants a weaker currency, and which wants a stronger one?",
+   "back": "**Net exporters** → weaker (their goods get cheaper abroad).\n**Net importers** → stronger (imports get cheaper).",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "65c1f960d362",
+   "type": "multiline",
+   "front": "Three tools a central bank can use to defend its currency?",
+   "back": "1) **Verbal** intervention ('jawboning') · 2) **direct** intervention (sell FX reserves, buy own currency) · 3) **raise rates**\n💡 Direct intervention needs large FX reserves, and they can run out.",
+   "deck": "Financial Markets",
+   "chapter": "02 Currency Markets",
+   "source": "Currency",
+   "file": "Flashcards/Finance/Financial Markets/02 Currency Markets.md"
+  },
+  {
+   "id": "ab52b88d4b5a",
+   "type": "multiline",
+   "front": "Market yields on 10-year bonds jump from 4% to 5.5%. What happens to the **price** of an existing 4%-coupon bond — and why?",
+   "back": "Price **falls** (≈ 1,000 → 887). A new buyer can get 5.5% elsewhere, so the old bond must get cheaper until its total return also equals 5.5%.\n💡 Price ↑ ⇔ yield ↓. Longer maturity = bigger price move (duration). See Case C02.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "76559be9d464",
+   "type": "basic",
+   "front": "What is **a bond (fixed-income asset)**?",
+   "back": "A tradable IOU: the issuer pays fixed **coupons** and repays the **principal** (face value) at maturity.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "5299fefcba4b",
+   "type": "basic",
+   "front": "Why does **a bond (fixed-income asset)** matter?",
+   "back": "Bonds are the **biggest** asset class (≈ $160tn of ≈ $365tn global debt). Their yields set the **cost of money** for governments and companies.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "0a2d6ec3e987",
+   "type": "basic",
+   "front": "What is **a bond's yield**?",
+   "back": "The return an investor earns by buying a bond at today's market price (coupons + the move to face value at maturity).",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "c851840cb9ff",
+   "type": "basic",
+   "front": "Why does **a bond's yield** matter?",
+   "back": "It is the **most important number** in bond markets. It moves opposite to price and reflects how likely investors think repayment is.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "0d20be8af776",
+   "type": "basic",
+   "front": "What is **the sovereign debt market**?",
+   "back": "The market where governments sell bonds to finance their budget deficits.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "b6fd00c8a5db",
+   "type": "basic",
+   "front": "Why does **the sovereign debt market** matter?",
+   "back": "It is the largest bond market, and sovereign yields are the **base rate** on top of which every other borrower pays a spread.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "16c300e0087e",
+   "type": "basic",
+   "front": "What is **US Treasuries**?",
+   "back": "Bonds issued by the US government. Key maturities: **2, 5, 10 and 30 years**.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "f8cb1975c2a6",
+   "type": "basic",
+   "front": "Why does **US Treasuries** matter?",
+   "back": "≈ 1/5 of the global bond market. They are the world's safe asset and **benchmark**: the reserve currency, the deepest liquidity, the largest economy and its taxing power.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "3c27ec41ece1",
+   "type": "multiline",
+   "front": "What is **the yield curve**?",
+   "back": "The yields of one issuer's bonds plotted across maturities. Every issuer has one; the **US Treasury curve** is the benchmark.\n💡 ⚠ My note said it's 'only US Treasuries'; there are Bund, JGB and corporate curves too.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "4f03dee683cc",
+   "type": "multiline",
+   "front": "Why does **the yield curve** matter?",
+   "back": "Its shape shows what markets expect from rates and growth. An **inverted** curve (short > long) has preceded most US recessions, and the 10y drives mortgage rates.\n💡 ⚠ My note said it's 'only US Treasuries'; there are Bund, JGB and corporate curves too.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "1e7a5f7d6880",
+   "type": "basic",
+   "front": "What is **a credit rating**?",
+   "back": "An agency's (S&P, Moody's, Fitch) assessment of a borrower's default risk. **BBB- and above = investment grade**; below = 'junk' / high yield.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "942b02477cff",
+   "type": "basic",
+   "front": "Why does **a credit rating** matter?",
+   "back": "Many funds may only hold investment grade, so falling below BBB- triggers **forced selling** and a jump in yields.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "6b896689815f",
+   "type": "basic",
+   "front": "What is **a credit default swap (CDS)**?",
+   "back": "An OTC contract that works like insurance against a borrower's default. The buyer pays a premium (in bp per year).",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "a95b6a7b2360",
+   "type": "basic",
+   "front": "Why does **a credit default swap (CDS)** matter?",
+   "back": "It is a real-time, market-based gauge of credit risk that usually moves **before** the rating agencies do.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "b1ea40c6bf8f",
+   "type": "cloze",
+   "text": "Bond price ↑ ⇒ yield ==↓== · bond price ↓ ⇒ yield ==↑==",
+   "cloze": 0,
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "e57a0c67b6fd",
+   "type": "cloze",
+   "text": "Bond price ↑ ⇒ yield ==↓== · bond price ↓ ⇒ yield ==↑==",
+   "cloze": 1,
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "a7c3cedc3de5",
+   "type": "basic",
+   "front": "Four main drivers of government bond yields?",
+   "back": "1) **Credit risk** (debt/GDP, deficit/GDP, rating, CDS) · 2) **central-bank short-term rates** · 3) **inflation** · 4) long-run **growth / demographics**",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "58d1c2c04c3a",
+   "type": "basic",
+   "front": "Two fiscal ratios bond investors watch for credit risk?",
+   "back": "**Debt / GDP** and **budget deficit / GDP**, and above all their **trend**.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "f69b737709e3",
+   "type": "multiline",
+   "front": "Why does a 10-year bond lose more than a 2-year bond when yields rise by the same amount?",
+   "back": "Higher **duration**: more of its cash flows lie far in the future, and each is discounted by the higher yield for longer.\n💡 See Case C02.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "1cdc61a78855",
+   "type": "basic",
+   "front": "Why do companies issue bonds instead of only equity or bank loans?",
+   "back": "Interest is **tax-deductible**, and bonds make it easier to raise large **long-term** funding than bank loans.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "e9fcba5428e6",
+   "type": "basic",
+   "front": "How is a corporate bond's yield built up?",
+   "back": "**Treasury yield (same maturity) + credit spread**. Riskier companies pay a wider spread.",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "bd9992a85b9c",
+   "type": "basic",
+   "front": "Four reasons US Treasuries are the global benchmark?",
+   "back": "Largest **economy** · strong **taxing power** / safety · **reserve currency** (the world needs dollars) · the deepest **liquidity**",
+   "deck": "Financial Markets",
+   "chapter": "03 Fixed Income Assets",
+   "source": "Bond Markets Mechanisms",
+   "file": "Flashcards/Finance/Financial Markets/03 Fixed Income Assets.md"
+  },
+  {
+   "id": "4b41672c4763",
+   "type": "cloze",
+   "text": "Gordon growth terminal value: TV = ==FCF_n × (1 + g)== / ==(WACC − g)==\n💡 Usually 60–80% of a DCF's value — that's why DCF is 'assumption-prone'. See Case C09.",
+   "cloze": 0,
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "0ceeef5b5dbb",
+   "type": "cloze",
+   "text": "Gordon growth terminal value: TV = ==FCF_n × (1 + g)== / ==(WACC − g)==\n💡 Usually 60–80% of a DCF's value — that's why DCF is 'assumption-prone'. See Case C09.",
+   "cloze": 1,
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "5049ffbe0689",
+   "type": "multiline",
+   "front": "Company A: dividend yield 5%. Company B (same dividend): 2.5%. Which one is *cheaper*?",
+   "back": "**A is cheaper.** Same dividend ÷ lower price = higher yield. A high yield can mean undervalued — or that the market expects a dividend cut.\n💡 ⚠ Fixes my note, which said the 5% company is overvalued.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "87b2a597cf33",
+   "type": "basic",
+   "front": "What is **equity (a share / stock)**?",
+   "back": "A share of ownership in a company that entitles the owner to the **residual earnings** and a say in governance.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "a208e3f0815c",
+   "type": "basic",
+   "front": "Why does **equity (a share / stock)** matter?",
+   "back": "The 2nd-biggest asset class after bonds. Riskier than bonds: the downside is at most −100%, the upside is unlimited.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "bde3475dcd69",
+   "type": "multiline",
+   "front": "What is **market capitalisation**?",
+   "back": "**Shares outstanding × current share price**: the market value of all of a company's equity.\n💡 ⚠ My note said 'a total of shares outstanding'; that is missing the price.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "221a7bdf6181",
+   "type": "multiline",
+   "front": "Why does **market capitalisation** matter?",
+   "back": "It measures company size and is the numerator of P/E (market cap ÷ earnings).\n💡 ⚠ My note said 'a total of shares outstanding'; that is missing the price.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "9adc3f590698",
+   "type": "basic",
+   "front": "What is **a dividend**?",
+   "back": "A regular cash payment to shareholders (quarterly or yearly) out of after-tax earnings.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "cc8af5779aff",
+   "type": "basic",
+   "front": "Why does **a dividend** matter?",
+   "back": "It is the income part of a stock's return and is used in relative valuation via the **dividend yield** (DPS ÷ price).",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "d70f3f96a042",
+   "type": "basic",
+   "front": "What is **absolute valuation (DCF)**?",
+   "back": "Valuing a company from its own cash flows: discount future FCF at the WACC, add a terminal value, then + cash − debt, ÷ shares.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "a332209acce8",
+   "type": "basic",
+   "front": "Why does **absolute valuation (DCF)** matter?",
+   "back": "It is anchored to fundamentals and disciplined, but **assumption-prone**: the terminal value is usually 60–80% of the result.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "02dba094a25e",
+   "type": "basic",
+   "front": "What is **relative valuation**?",
+   "back": "Valuing a company by comparing its multiples (P/E, dividend yield…) with similar peers.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "0bce19399995",
+   "type": "basic",
+   "front": "Why does **relative valuation** matter?",
+   "back": "It is quick and directional. The risk: if the whole peer group is mispriced, so is your answer.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "60f4c9f967da",
+   "type": "basic",
+   "front": "What is **the P/E ratio**?",
+   "back": "Share price ÷ earnings per share (= market cap ÷ net income).",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "098e853a1a42",
+   "type": "basic",
+   "front": "Why does **the P/E ratio** matter?",
+   "back": "How much investors pay for $1 of earnings. A high P/E means high expected growth (or overvaluation). It varies a lot by industry.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "0efe17ad8c12",
+   "type": "basic",
+   "front": "Two reasons a company goes public (IPO)?",
+   "back": "1) **Liquidity / exit** for existing investors · 2) **raise capital** to grow",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "b4479c98ac23",
+   "type": "basic",
+   "front": "Name 5 major equity indices.",
+   "back": "S&P 500 · Dow Jones Industrial · NASDAQ Composite · FTSE 100 · DAX",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "7ea717057bc7",
+   "type": "multiline",
+   "front": "What does a company's share price react to on earnings day?",
+   "back": "Results **relative to expectations**, and above all the **guidance** for the future. A beat with weak guidance can still fall.\n💡 ⚠ My note said 'beat → stock grows'. See Case C11.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "6c80542babd5",
+   "type": "basic",
+   "front": "Four parts of a fundamental equity analysis?",
+   "back": "1) **Industry** (size, growth, share, competition) · 2) **buyers & suppliers** · 3) **cost base** (e.g. commodities) · 4) overall **demand & cost drivers**",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "c7555758e670",
+   "type": "multiline",
+   "front": "Steps of a DCF?",
+   "back": "1) Forecast FCF (5–10y) · 2) WACC · 3) **terminal value** · 4) discount everything → EV · 5) + cash − debt → equity · 6) ÷ shares\n💡 My note was missing the terminal value. See Case C09.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "2c6be5df7f45",
+   "type": "cloze",
+   "text": "Dividend yield = ==dividend per share== ÷ ==share price==",
+   "cloze": 0,
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "47a2e9dec75c",
+   "type": "cloze",
+   "text": "Dividend yield = ==dividend per share== ÷ ==share price==",
+   "cloze": 1,
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "1cf86cdb938d",
+   "type": "multiline",
+   "front": "P/E ignores debt. Which multiple do you use when companies have very different debt levels?",
+   "back": "**EV / EBITDA**: enterprise value includes net debt.\n💡 See Case C10.",
+   "deck": "Financial Markets",
+   "chapter": "04 Equity Markets",
+   "source": "Equity Valuation",
+   "file": "Flashcards/Finance/Financial Markets/04 Equity Markets.md"
+  },
+  {
+   "id": "3701e6b5058d",
+   "type": "basic",
+   "front": "What is **a commodity**?",
+   "back": "A standardised raw material used to produce goods. Three groups: **metals, energy, agriculture**.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "ae111cb7c23e",
+   "type": "basic",
+   "front": "Why does **a commodity** matter?",
+   "back": "Prices follow physical supply and demand and feed into every company's cost base and into inflation (cost-push).",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "9968a1789f12",
+   "type": "basic",
+   "front": "What is **the commodities market**?",
+   "back": "The market where commodities are traded, largely OTC and through futures. Regional benchmarks such as WTI, Brent and Dubai.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "3a73865a2d4d",
+   "type": "basic",
+   "front": "Why does **the commodities market** matter?",
+   "back": "It is increasingly **financialised** (leveraged futures and options). Price shocks spread into inflation, currencies, bonds and equities.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "4f86adb358f3",
+   "type": "basic",
+   "front": "What is **a futures contract**?",
+   "back": "An agreement to buy or sell an asset at a fixed price on a future date.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "1268c42d2e01",
+   "type": "basic",
+   "front": "Why does **a futures contract** matter?",
+   "back": "It lets producers and consumers **hedge** price risk. Speculators take the other side and provide liquidity.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "f881ec837628",
+   "type": "basic",
+   "front": "What is **oil**?",
+   "back": "The world's most important commodity: an energy-dense fossil fuel, traded in **barrels** (159 litres).",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "c5269b55beb8",
+   "type": "basic",
+   "front": "Why does **oil** matter?",
+   "back": "It powers transport, heating, chemicals and agriculture. Oil shocks (1973, 1979, 1990, 2022) cause inflation and recessions.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "851cda0450d4",
+   "type": "basic",
+   "front": "What is **OPEC**?",
+   "back": "The Organization of the Petroleum Exporting Countries, which sets **production quotas** for its members.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "69ebe608fa1b",
+   "type": "basic",
+   "front": "Why does **OPEC** matter?",
+   "back": "By controlling supply it can move the global oil price.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "027d8dfebd93",
+   "type": "basic",
+   "front": "What is **the Strategic Petroleum Reserve (SPR)**?",
+   "back": "Government oil stockpiles, created after the 1973 oil shock.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "ac53caba6b0c",
+   "type": "basic",
+   "front": "Why does **the Strategic Petroleum Reserve (SPR)** matter?",
+   "back": "A buffer that can be released during supply shocks, but it is finite (weeks to months).",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "9a4d86acdb9a",
+   "type": "basic",
+   "front": "Three stages of the commodity value chain?",
+   "back": "**Upstream** (extraction) → **midstream** (transport) → **downstream** (refining / processing)",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "25b195841da1",
+   "type": "basic",
+   "front": "Roughly what share of world trade goes by sea?",
+   "back": "Up to ≈ **90%**, because most commodities are produced far from where they're needed.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "fe8a04ac6ff0",
+   "type": "basic",
+   "front": "Who in the commodity market is exposed to *falling* prices, and who to *rising* ones?",
+   "back": "Falling → **producers** (Aramco, Exxon, Shell…). Rising → **consumers** (airlines, chemicals, utilities).",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "b13a0b315cd4",
+   "type": "multiline",
+   "front": "Speculators vs. investors in commodities: horizon, risk appetite and volume?",
+   "back": "**Speculators**: short-term, high risk, high volume.\n**Investors**: long-term, low risk, low volume.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "8dc92389ab31",
+   "type": "basic",
+   "front": "Roughly what share of an airline's operating costs is fuel?",
+   "back": "≈ **30%**, which is why airlines hedge oil.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "7325d0614dcc",
+   "type": "multiline",
+   "front": "Main drivers of commodity supply and of demand?",
+   "back": "**Supply**: nature (hurricanes, floods, droughts), storage costs.\n**Demand**: politics (wars, trade wars), technology and consumption habits.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "4911b3d0010e",
+   "type": "basic",
+   "front": "How is crude oil classified, and which kind is worth least?",
+   "back": "By **weight** (light ↔ heavy) and **sulphur** (sweet ↔ sour). **Heavy + sour** is the least valuable.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "a748d7b360b0",
+   "type": "cloze",
+   "text": "Oil shocks: ==1973== Yom Kippur War embargo → SPRs created · ==1979== Iranian Revolution · ==1990== Gulf War · ==2022== war in Ukraine",
+   "cloze": 0,
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "89f28ed16913",
+   "type": "cloze",
+   "text": "Oil shocks: ==1973== Yom Kippur War embargo → SPRs created · ==1979== Iranian Revolution · ==1990== Gulf War · ==2022== war in Ukraine",
+   "cloze": 1,
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "26afa3a5f633",
+   "type": "cloze",
+   "text": "Oil shocks: ==1973== Yom Kippur War embargo → SPRs created · ==1979== Iranian Revolution · ==1990== Gulf War · ==2022== war in Ukraine",
+   "cloze": 2,
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "7b094c5b423b",
+   "type": "cloze",
+   "text": "Oil shocks: ==1973== Yom Kippur War embargo → SPRs created · ==1979== Iranian Revolution · ==1990== Gulf War · ==2022== war in Ukraine",
+   "cloze": 3,
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "9156b32f26ca",
+   "type": "multiline",
+   "front": "Contango vs. backwardation?",
+   "back": "**Contango**: futures > spot (curve slopes up), the market is well supplied.\n**Backwardation**: futures < spot, the market is tight right now.\n💡 See Case C08.",
+   "deck": "Financial Markets",
+   "chapter": "05 Commodities Markets",
+   "source": "Commodities Markets",
+   "file": "Flashcards/Finance/Financial Markets/05 Commodities Markets.md"
+  },
+  {
+   "id": "f18890dae5a5",
+   "type": "multiline",
+   "front": "Central bank rates → Bond prices: The central bank raises rates. What happens to existing bond prices?",
+   "back": "Rates ↑ → yields ↑ → bond prices ↓\nNew bonds pay more, so old bonds must get cheaper to compete. Also, if bond yields were below bank rates, investors would just park money in the bank.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "d76b782ce7f4",
+   "type": "multiline",
+   "front": "Inflation → Bonds: Inflation rises. What happens to bonds, and who wins and who loses?",
+   "back": "Inflation ↑ → real value of coupons ↓ + expected rate hikes → yields ↑ → prices ↓\n**Lenders lose** (fixed payments buy less). **Borrowers win** (debt is eroded), which is why governments quietly like some inflation.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "9b934583b135",
+   "type": "multiline",
+   "front": "Inflation + central bank → Currency: Inflation is high and the central bank does **not** hike as expected. What happens to the currency?",
+   "back": "Dovish surprise → real rates ↓ → capital outflow → currency ↓\nIf it hikes **more** than expected, the currency strengthens. Markets react to the **surprise**.\n💡 See Case C05.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "ce61b99c5c45",
+   "type": "multiline",
+   "front": "Rate hikes → Currency demand: Why do higher interest rates usually strengthen a currency?",
+   "back": "Rates ↑ → bonds (e.g. Treasuries) pay more → foreign investors buy the currency to buy them → currency ↑\nTightening monetary policy is the classic defence against currency weakness.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "c1140719a0da",
+   "type": "multiline",
+   "front": "Fed hikes → Emerging markets: Why do emerging-market currencies suffer when the Fed hikes?",
+   "back": "Fed ↑ → USD ↑ → capital leaves EM for US yields → EM currencies ↓ → USD debts cost more\nEM central banks are often forced to hike into a weak economy.\n💡 See Case C12.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "ea9f96968e02",
+   "type": "multiline",
+   "front": "10y Treasury yield → GDP: The 10y Treasury yield rises sharply. How does it reach US GDP?",
+   "back": "10y ↑ → mortgage rates ↑ → housing demand & starts ↓ → construction / consumer spending ↓ → GDP ↓\n30y mortgages are priced off the 10y because they are usually repaid or refinanced within ~7–10 years.\n💡 See Case C04.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "985374c5de13",
+   "type": "multiline",
+   "front": "Treasury yields → Corporate borrowing: Treasury yields rise. What happens to corporate bond yields?",
+   "back": "Treasury yield ↑ → corporate yield = Treasury + spread ↑ → borrowing costs ↑\nEvery investment-grade bond worldwide moves with Treasuries; spreads widen further if growth fears rise.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "481fc66cb39a",
+   "type": "multiline",
+   "front": "Inverted yield curve → Recession: What does an inverted yield curve signal?",
+   "back": "Short rates high (Fed hiking) + long rates lower (cuts expected) → markets expect a slowdown / recession\nIt is a signal, not a cause. It has preceded most US recessions.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "5cd2399ff5cb",
+   "type": "multiline",
+   "front": "Fiscal deficits → Bond yields: Explain the sovereign debt **doom loop**.",
+   "back": "Deficits ↑ → debt/GDP ↑ → credit risk ↑ → yields ↑ → interest bill ↑ → deficits ↑ …\nInvestors watch the **trend**. A credible tightening plan can break the loop.\n💡 See Case C03.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "f8ca7dd97e22",
+   "type": "multiline",
+   "front": "Rating downgrade → Forced selling: Why is a downgrade from BBB- to BB+ worse than other one-notch downgrades?",
+   "back": "Below investment grade → mandates forbid holding it → forced selling + index exclusion → yields jump\nThis is a 'fallen angel'. The CDS usually prices the risk before the agencies act.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "1059ed3b65b2",
+   "type": "multiline",
+   "front": "Oil price → Inflation: Oil spikes. What kind of inflation follows, and how can it become persistent?",
+   "back": "Oil ↑ → transport, energy and production costs ↑ → **cost-push** inflation → (wage demands) → **built-in** inflation\nIt is the central bank's worst case: inflation ↑ while growth ↓ (stagflation).",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "f1c54c73a653",
+   "type": "multiline",
+   "front": "Oil price → Company profits: Oil rises 60%. Whose profits rise and whose fall?",
+   "back": "Producers / exporters ↑ · airlines, chemicals, logistics ↓ · refiners mixed\nThis depends on the cost base, which is why the commodities link is part of equity analysis.\n💡 See Case C07.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "c0aa56aace94",
+   "type": "multiline",
+   "front": "Oil price → Currencies: Oil spikes. What happens to the currencies of oil importers vs. exporters?",
+   "back": "Importers (JPY, INR, EUR) ↓: bigger import bill · exporters (NOK, CAD) ↑\nThe USD often rises too: it is a safe haven, and oil is priced in dollars.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "254176bb2e01",
+   "type": "multiline",
+   "front": "Unemployment → GDP: Unemployment rises. How does that hit GDP?",
+   "back": "Jobs ↓ → household income ↓ → consumer spending ↓ → GDP ↓\nGovernments step in with spending, which can add to inflation (demand-pull).",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "280dd1dac274",
+   "type": "multiline",
+   "front": "Business confidence → GDP: Why does a falling PMI warn about GDP before GDP is published?",
+   "back": "Confidence ↓ → orders & investment ↓ → production ↓ → GDP ↓ (later)\nPMI and housing are leading indicators; GDP comes out last.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "ec59a07bf5ca",
+   "type": "multiline",
+   "front": "GDP growth → Stock prices: How does economic growth reach stock prices?",
+   "back": "GDP ↑ → company revenues & earnings ↑ → expected cash flows ↑ → share prices ↑\nSome companies beat the economy, but a healthy economy lifts most of them.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "b3b3a343ccb0",
+   "type": "multiline",
+   "front": "Interest rates → Stock valuations: Rates rise. Why do growth stocks fall more than value stocks?",
+   "back": "Rates ↑ → WACC ↑ → PV of distant cash flows / terminal value ↓↓ → long-duration (growth) stocks ↓ most\nValue stocks earn more of their cash flow near-term, so they are less sensitive.\n💡 See Cases C09 + C12.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "5bfa4516bf51",
+   "type": "multiline",
+   "front": "Strong home currency → Multinational earnings: The USD strengthens. What happens to a US company that earns 40% in Europe?",
+   "back": "USD ↑ → euro revenue converts into fewer dollars → reported earnings ↓ → DCF value ↓\nThis is translation risk, and why global companies hedge FX.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "103648eb8d1a",
+   "type": "multiline",
+   "front": "Earnings vs. expectations → Share price: A company beats EPS but cuts guidance. Why can the stock fall ~20%?",
+   "back": "Lower forward EPS × lower P/E multiple → price ↓ on both counts\nThe beat was priced in; the guidance changes the future the price is built on.\n💡 See Case C11.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "e6f8a4f079d1",
+   "type": "multiline",
+   "front": "Weak currency → Trade & inflation: A currency weakens. What happens to exports, imports and inflation?",
+   "back": "Currency ↓ → exports cheaper abroad ↑ · imports more expensive → **imported inflation** ↑\nThat's why net exporters like a weaker currency and net importers a stronger one.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "773f400023e0",
+   "type": "multiline",
+   "front": "Storage capacity → Futures prices: How could WTI futures go negative in April 2020?",
+   "back": "Demand collapse → storage full → holders of expiring contracts must take physical delivery → pay others to take it → price < 0\nThis is the extreme version of 'storing commodities costs money' (contango).\n💡 See Case C08.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  },
+  {
+   "id": "bdb9b5f0d25c",
+   "type": "multiline",
+   "front": "Commodity trading → USD demand: Why does commodity trading create demand for US dollars?",
+   "back": "Most commodities are priced in USD → traders and importers must buy dollars to pay → structural USD demand\nThis is part of why the dollar is the global reserve currency.",
+   "deck": "Financial Markets",
+   "chapter": "06 Connections",
+   "source": "Financial Markets - Main",
+   "file": "Flashcards/Finance/Financial Markets/06 Connections.md"
+  }
+ ]
 }
