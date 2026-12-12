@@ -1,0 +1,11 @@
+{
+  "name": "anki-cards-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:cards": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}

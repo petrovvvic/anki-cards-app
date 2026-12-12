@@ -2,13 +2,11 @@
 
 const $ = (s) => document.querySelector(s);
 const MIN = 60e3, DAY = 864e5;
-const LS_PROGRESS = "fc.progress", LS_TOKEN = "fc.token", LS_REPO = "fc.repo";
-const SYNC_BRANCH = "progress", SYNC_PATH = "progress.json";
+const LS_PROGRESS = "fc.progress";
 
 let data = { cards: [], files: [] };
 // progress = { cards: { [id]: { due, ivl, ease, reps, lapses, last } }, updatedAt }
 let progress = { cards: {}, updatedAt: 0 };
-let remoteSha = null;
 let session = null;
 
 /* ---------- Markdown-ish rendering ---------- */
@@ -98,7 +96,7 @@ const isNew = (c) => !progress.cards[c.id];
 const isDue = (c, now = Date.now()) => !isNew(c) && progress.cards[c.id].due <= now;
 const lastOf = (cards) => cards.reduce((m, c) => Math.max(m, progress.cards[c.id]?.last || 0), 0);
 
-/* ---------- Persistence & GitHub sync ---------- */
+/* ---------- Persistence & server sync ---------- */
 function saveLocal() { localStorage.setItem(LS_PROGRESS, JSON.stringify(progress)); }
 function loadLocal() {
   try { const p = JSON.parse(localStorage.getItem(LS_PROGRESS)); if (p?.cards) progress = p; } catch {}
@@ -118,70 +116,50 @@ function mergeProgress(a, b) {
   for (const [d, n] of Object.entries(b.days || {})) days[d] = Math.max(days[d] || 0, n);
   return { cards, days, updatedAt: Math.max(a.updatedAt || 0, b.updatedAt || 0) };
 }
-function defaultRepo() {
-  const m = location.hostname.match(/^([^.]+)\.github\.io$/);
-  const seg = location.pathname.split("/").filter(Boolean)[0];
-  return m && seg ? `${m[1]}/${seg}` : "";
-}
-const repo = () => localStorage.getItem(LS_REPO) || defaultRepo();
-const token = () => localStorage.getItem(LS_TOKEN) || "";
-const b64enc = (s) => btoa(unescape(encodeURIComponent(s)));
-const b64dec = (s) => decodeURIComponent(escape(atob(s.replace(/\s/g, ""))));
-
 function setSync(cls, text) { const el = $("#sync-status"); el.className = `sync ${cls}`; el.textContent = text; }
 
-async function gh(method, body) {
-  const url = `https://api.github.com/repos/${repo()}/contents/${SYNC_PATH}` + (method === "GET" ? `?ref=${SYNC_BRANCH}&t=${Date.now()}` : "");
-  const res = await fetch(url, {
-    method,
-    headers: { Authorization: `Bearer ${token()}`, Accept: "application/vnd.github+json" },
-    body: body ? JSON.stringify(body) : undefined,
-    cache: "no-store",
-  });
-  return res;
-}
+// Server sync: /api/progress stores progress in a private Vercel Blob store and merges on write.
 async function pull() {
-  if (!token() || !repo()) { setSync("local", "Local only"); return; }
   setSync("", "Syncing…");
   try {
-    const res = await gh("GET");
-    if (res.status === 404) { remoteSha = null; setSync("ok", "Synced"); return; }
-    if (!res.ok) throw new Error(`GitHub ${res.status}`);
-    const j = await res.json();
-    remoteSha = j.sha;
-    progress = mergeProgress(progress, JSON.parse(b64dec(j.content)));
+    const res = await fetch("/api/progress", { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const remote = await res.json();
+    const before = JSON.stringify(progress.cards);
+    progress = mergeProgress(progress, remote);
     saveLocal();
-    setSync("ok", "Synced");
-  } catch (e) { console.error(e); setSync("err", "Sync failed"); }
+    // Local reviews the server hasn't seen yet (e.g. made offline) get uploaded.
+    if (Object.keys(progress.cards).length > Object.keys(remote.cards || {}).length || before !== JSON.stringify(progress.cards)) {
+      dirty = true; push();
+    } else setSync("ok", "Synced");
+  } catch (e) { console.error(e); setSync("err", "Offline"); }
 }
 let pushTimer = null, pushing = false, dirty = false;
-function schedulePush(delay = 4000) {
+function schedulePush(delay = 3000) {
   dirty = true;
   clearTimeout(pushTimer);
-  if (token() && repo()) { setSync("", "Unsaved"); pushTimer = setTimeout(push, delay); }
+  setSync("", "Unsaved");
+  pushTimer = setTimeout(push, delay);
 }
-async function push(retry = true) {
-  if (!dirty || pushing || !token() || !repo()) return;
+async function push() {
+  if (!dirty || pushing) return;
   pushing = true; dirty = false;
   setSync("", "Saving…");
   try {
-    progress.updatedAt = Date.now();
-    const res = await gh("PUT", {
-      message: `Rehearsal ${new Date().toISOString().slice(0, 16).replace("T", " ")}`,
-      content: b64enc(JSON.stringify(progress, null, 1)),
-      branch: SYNC_BRANCH,
-      ...(remoteSha ? { sha: remoteSha } : {}),
+    const res = await fetch("/api/progress", {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(progress),
+      keepalive: true,
     });
-    if ((res.status === 409 || res.status === 422) && retry) {
-      pushing = false; dirty = true;
-      await pull();
-      return push(false);
-    }
-    if (!res.ok) throw new Error(`GitHub ${res.status}`);
-    remoteSha = (await res.json()).content.sha;
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    progress = mergeProgress(progress, await res.json());
+    saveLocal();
     setSync("ok", "Synced");
-  } catch (e) { console.error(e); dirty = true; setSync("err", "Save failed, will retry"); }
-  finally { pushing = false; }
+  } catch (e) {
+    console.error(e); dirty = true; setSync("err", "Save failed, retrying");
+    clearTimeout(pushTimer); pushTimer = setTimeout(push, 15000);
+  } finally { pushing = false; }
 }
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") push(); });
 
@@ -430,25 +408,10 @@ $("#back-btn").onclick = () => { session = null; push(); renderHome(); };
 $("#done-btn").onclick = renderHome;
 $("#home-link").onclick = (e) => { e.preventDefault(); session = null; renderHome(); };
 document.addEventListener("keydown", (e) => {
-  if (!session || $("#settings").open) return;
+  if (!session) return;
   if (e.key === " " || e.key === "Enter") { e.preventDefault(); reveal(); }
   else if (["1", "2", "3", "4"].includes(e.key)) rate(+e.key);
 });
-
-/* ---------- Settings ---------- */
-$("#settings-btn").onclick = () => {
-  $("#repo-input").value = repo();
-  $("#token-input").value = token();
-  $("#settings").showModal();
-};
-$("#settings-save").onclick = async () => {
-  const r = $("#repo-input").value.trim(), t = $("#token-input").value.trim();
-  r ? localStorage.setItem(LS_REPO, r) : localStorage.removeItem(LS_REPO);
-  t ? localStorage.setItem(LS_TOKEN, t) : localStorage.removeItem(LS_TOKEN);
-  await pull();
-  if (Object.keys(progress.cards).length) { dirty = true; await push(); }
-  if (!session) renderHome();
-};
 
 /* ---------- Boot ---------- */
 (async function init() {

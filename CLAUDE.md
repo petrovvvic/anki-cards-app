@@ -55,5 +55,6 @@ Cards that connect two areas (e.g. physical traits of a commodity ↔ its market
 
 ## App
 
-- `docs/` is served by GitHub Pages. `docs/cards.json` is generated, don't edit by hand.
-- Review history is stored in `progress.json` on the `progress` branch, written from the browser via the GitHub API (token in the browser's local storage). Don't touch that branch from scripts.
+- Hosted on Vercel (project `anki-cards-app`, team `andrei-e1d5`), deployed automatically from `main` on GitHub. `vercel.json` serves `docs/` as static files; `api/` holds Vercel Functions.
+- `docs/cards.json` is generated, don't edit by hand.
+- Review history: `api/progress.js` stores one `progress.json` in the private Vercel Blob store `anki-progress` (env `BLOB_READ_WRITE_TOKEN`, set by the store connection). Writes merge and never delete (newest review per card wins). The browser also keeps a local copy.

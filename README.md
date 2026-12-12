@@ -1,27 +1,22 @@
 # Flashcards
 
-Spaced-repetition study page for flashcards generated from an Obsidian vault, hosted on GitHub Pages.
+Spaced-repetition study page for flashcards generated from an Obsidian vault, hosted on Vercel.
 
 - `scripts/build.mjs` parses flashcard Markdown files in the vault into `docs/cards.json`.
-- `scripts/publish.sh` builds, commits and pushes.
-- `docs/` is the static site (no build step, no dependencies).
+- `scripts/publish.sh` builds, commits and pushes (Vercel redeploys).
+- `docs/` is the static site (no build step); `api/` holds the progress function.
 
-## Tracking rehearsals on a static site
+## Hosting and rehearsal tracking
 
-Each review stores `last` (when you rehearsed), `due`, interval and ease per card. The page shows the last rehearsal per deck and chapter and flags anything not rehearsed in 7+ days.
-
-Progress is always saved in the browser. To sync it across devices, open **Settings** on the page and add a
-[fine-grained token](https://github.com/settings/personal-access-tokens/new) limited to this repository with
-**Contents: Read and write**. The page then commits `progress.json` to the `progress` branch. That branch is separate from the site, so a review never triggers a Pages rebuild.
+Hosted on Vercel, deployed from `main`. `docs/` is the static site; `api/progress.js` is a Vercel Function that keeps review history (last rehearsal, due date, interval per card, reviews per day) in a private Vercel Blob store, so it syncs across devices with no setup. The browser keeps a local copy and uploads anything made offline.
 
 ## Setup
 
 ```
 cp .env.example .env    # set VAULT_PATH
+npm install
 node scripts/build.mjs
 ```
-
-GitHub Pages: Settings → Pages → Deploy from branch `main`, folder `/docs`.
 
 ## Card syntax
 

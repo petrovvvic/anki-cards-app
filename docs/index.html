@@ -17,7 +17,6 @@
     <a href="#" id="home-link" class="brand"><span class="mark"></span>Flashcards</a>
     <div class="header-right">
       <span id="sync-status" class="sync" title="Progress sync status"></span>
-      <button id="settings-btn" class="btn">Settings</button>
     </div>
   </header>
 
@@ -59,21 +58,6 @@
     </section>
   </main>
 
-  <dialog id="settings">
-    <form method="dialog">
-      <h2>Progress sync</h2>
-      <p class="muted">Rehearsal history is committed to <code>progress.json</code> on the
-        <code>progress</code> branch of the repo, so it syncs between devices. You need a
-        fine-grained GitHub token with <b>Contents: read and write</b> on this repo only.
-        The token is kept in this browser's local storage and is never committed.</p>
-      <label>Repository (owner/name)<input id="repo-input" placeholder="owner/repo"></label>
-      <label>Token<input id="token-input" type="password" placeholder="github_pat_…" autocomplete="off"></label>
-      <div class="dialog-actions">
-        <button value="cancel" class="btn">Cancel</button>
-        <button id="settings-save" value="save" class="btn dark">Save</button>
-      </div>
-    </form>
-  </dialog>
 
   <script src="app.js"></script>
 </body>
