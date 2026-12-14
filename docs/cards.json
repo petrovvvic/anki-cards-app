@@ -1,12 +1,33 @@
 {
- "generatedAt": "2026-12-14T01:52:03.608Z",
+ "generatedAt": "2026-12-14T02:29:33.549Z",
  "files": [
+  {
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md",
+   "created": "2026-12-13"
+  },
+  {
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md",
+   "created": "2026-12-13"
+  },
   {
    "deck": "Energy and Markets",
    "chapter": "01 Fossil Fuels",
    "source": "Commodity",
    "file": "Flashcards/Connections/Energy and Markets/01 Fossil Fuels.md",
    "created": "2026-12-10"
+  },
+  {
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md",
+   "created": "2026-12-13"
   },
   {
    "deck": "Energie",
@@ -73,6 +94,796 @@
   }
  ],
  "cards": [
+  {
+   "id": "bc2a1665ed2b",
+   "type": "basic",
+   "front": "What is the device level, and what does it rest on?",
+   "back": "The level below digital logic, really electrical engineering: how the computer works physically. It rests on the fact that a transistor can act as a very fast binary switch.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "e446a40c8f2f",
+   "type": "multiline",
+   "front": "Electricity: what are voltage, current and resistance? (water-pipe analogy)",
+   "back": "- **Voltage** (V, volts): the potential difference that pushes charge, like water pressure\n- **Current** (I, amperes): the flow of electrons, like the amount of water flowing\n- **Resistance** (R, ohms): how hard it is for electrons to flow, like a narrow pipe\n- Ohm's law: $V = I \\cdot R$. Electrical power: $P = V \\cdot I$",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "95a88e68af80",
+   "type": "basic",
+   "front": "What is a circuit?",
+   "back": "A closed loop of conducting material through which current flows from a source, through components, and back to the source.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "838714222d1e",
+   "type": "basic",
+   "front": "What is a digital circuit?",
+   "back": "A circuit in which only two logical values are present, represented by voltage ranges (e.g. 0–0.5 V means 0, 1–1.5 V means 1).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "2ed24909e2a2",
+   "type": "basic",
+   "front": "Why do computers use binary rather than, say, ten voltage levels?",
+   "back": "Values are stored by distinguishing levels of a continuous quantity like voltage. The more values you need to distinguish, the smaller the gap between them and the less reliable the memory. Binary needs only two.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "c93ee5794713",
+   "type": "multiline",
+   "front": "How does a single transistor work as an inverter?",
+   "back": "- Input (base) voltage low: transistor is off, acts like an infinite resistance, no current flows, so the output is pulled up to $V_{cc}$ (high, 1)\n- Input voltage high: transistor turns on, acts like a wire, so the output is pulled to ground (low, 0)\n- So high in gives low out, and low in gives high out: a NOT gate",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "86d9259df3e6",
+   "type": "basic",
+   "front": "What are the three connections of a (bipolar) transistor?",
+   "back": "Base (the input that switches it), collector (connected through a resistor to the supply voltage; the output is taken here), emitter (connected to ground).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "b12f0f0d4e0c",
+   "type": "basic",
+   "front": "What is a gate?",
+   "back": "A tiny electronic device that computes a function of two-valued (0/1) signals.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "4d113f01a9ce",
+   "type": "basic",
+   "front": "Name the five basic gates.",
+   "back": "NOT, NAND, NOR, AND, OR.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "cbbaeeec109b",
+   "type": "multiline",
+   "front": "Truth tables for inputs 00, 01, 10, 11: give the outputs of AND, OR, NAND, NOR.",
+   "back": "- AND: 0001\n- OR: 0111\n- NAND: 1110\n- NOR: 1000",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "5d7a7c7b5281",
+   "type": "basic",
+   "front": "Why are NAND and NOR the \"natural\" gates, cheaper than AND and OR?",
+   "back": "A transistor naturally inverts, so NAND and NOR need two transistors each, while AND and OR need an extra inverter (three).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "fe8493fb0f49",
+   "type": "basic",
+   "front": "What is special about NAND (and NOR)?",
+   "back": "They are complete: any Boolean function, and so any circuit, can be built from NAND gates alone (or NOR gates alone).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "84452d1613e6",
+   "type": "basic",
+   "front": "What is Boolean algebra?",
+   "back": "Algebra in which variables and functions can only take the values 0 and 1.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "bbd664ac25e3",
+   "type": "basic",
+   "front": "What is a Boolean function?",
+   "back": "A function of one or more 0/1 input variables whose result depends only on the values of those variables. It is described fully by its truth table.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "76fa09b0fb4f",
+   "type": "basic",
+   "front": "How many Boolean functions of n variables exist?",
+   "back": "$2^{2^n}$: the truth table has $2^n$ rows, each with output 0 or 1. For two variables: 16.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "0bc9307aeae4",
+   "type": "basic",
+   "front": "Why do engineers use Boolean algebra to simplify functions?",
+   "back": "To implement the same function with fewer gates: cheaper and faster.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "8c3c03f26c5d",
+   "type": "multiline",
+   "front": "How do you build any Boolean function (e.g. a 3-input majority function) from gates?",
+   "back": "1. Write down its truth table\n2. Provide inverters for the complement of each input\n3. Draw an AND gate for each row with a 1 in the result column\n4. Wire each AND gate to the right inputs (true or inverted)\n5. Feed all AND outputs into one OR gate",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "a052feaff49b",
+   "type": "basic",
+   "front": "What does a majority function of three inputs return?",
+   "back": "1 if at least two of the three inputs are 1, otherwise 0.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "bfa548ee7cd2",
+   "type": "basic",
+   "front": "What is an integrated circuit (chip)?",
+   "back": "A piece of silicon carrying many gates, with pins that connect them to the outside: each pin goes to a gate input or output, to power, or to ground.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "0b8f8c943387",
+   "type": "multiline",
+   "front": "DIP, PGA, LGA: how do they connect to the board?",
+   "back": "- **DIP** (dual inline package): two rows of pins along the sides, for small chips\n- **PGA** (pin grid array): pins on the bottom that fit into a socket\n- **LGA** (land grid array): flat pads on the bottom pressed against socket pads",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "a65b3bfe8c68",
+   "type": "basic",
+   "front": "Why can't a manufacturer just sell a chip with hundreds of millions of plain NAND gates?",
+   "back": "It would need about three pins per gate, so billions of pins. Chips must be designed with a high gates-to-pins ratio.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "85641a68815d",
+   "type": "basic",
+   "front": "What is a combinational circuit?",
+   "back": "A circuit with multiple inputs and outputs whose outputs are determined only by the current inputs (no memory).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "63e4f5582425",
+   "type": "basic",
+   "front": "What does a multiplexer do?",
+   "back": "It has $2^n$ data inputs, n control inputs and one output: the control inputs select which data input goes to the output.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "584174cb9dcd",
+   "type": "basic",
+   "front": "What does a decoder do?",
+   "back": "It takes an n-bit number as input and sets exactly one of its $2^n$ output lines to 1.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "f5a582a11957",
+   "type": "basic",
+   "front": "What does a comparator do?",
+   "back": "It compares two input words and outputs 1 if they are equal, 0 if not.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "d9b1a37688c9",
+   "type": "basic",
+   "front": "What does a shifter do?",
+   "back": "It shifts an n-bit word one bit left or right; a control line chooses the direction. Shifting left by one multiplies by 2, shifting right divides by 2.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "6c7e37b1c455",
+   "type": "basic",
+   "front": "Convert decimal 10 to binary.",
+   "back": "1010 (divide by 2 repeatedly and read the remainders bottom-up: 10→0, 5→1, 2→0, 1→1).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "cb5768b53e9a",
+   "type": "basic",
+   "front": "Compute 0101 + 0011 in binary.",
+   "back": "1000 (5 + 3 = 8). 1 + 1 gives 0, carry 1.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "b74b2afb0499",
+   "type": "basic",
+   "front": "Compute 1010 × 1010 in binary.",
+   "back": "1100100 (10 × 10 = 100). Shift-and-add: add 1010 shifted left by 1 and by 3 (10100 + 1010000).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "659a04d1c8df",
+   "type": "multiline",
+   "front": "What does a half adder compute, and with which gates?",
+   "back": "- Adds two bits A and B\n- Sum = A XOR B\n- Carry = A AND B",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "583e70dc5d4e",
+   "type": "basic",
+   "front": "Why isn't a half adder enough to add multi-bit numbers?",
+   "back": "It has no carry-in: it can't add the carry coming from the next lower bit position.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "77401ed8bd17",
+   "type": "multiline",
+   "front": "What does a full adder compute?",
+   "back": "- Inputs A, B and Carry in (from the lower bit)\n- Sum = A XOR B XOR Carry in\n- Carry out = 1 if at least two of the three inputs are 1",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "efbac6d8fa76",
+   "type": "basic",
+   "front": "How do you add two 16-bit numbers with full adders?",
+   "back": "Chain 16 full adders, one per bit; each carry out feeds the next adder's carry in (a ripple carry adder).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "566ec869abd9",
+   "type": "basic",
+   "front": "What is an ALU?",
+   "back": "Arithmetic logic unit: a circuit that performs AND, OR, NOT and addition on two machine words. An n-bit ALU is built from n identical 1-bit slices.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "30a814678ec1",
+   "type": "multiline",
+   "front": "In Tanenbaum's 1-bit ALU, what do the control signals F0 F1 select?",
+   "back": "- 00: A AND B\n- 01: A OR B\n- 10: NOT B\n- 11: A + B (sum)\nA 2-bit decoder turns F0 F1 into one active line.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "c55959a7394b",
+   "type": "basic",
+   "front": "What do ENA, ENB and INVA do in the 1-bit ALU?",
+   "back": "ENA and ENB enable inputs A and B (0 forces that input to 0); INVA inverts A. Normally ENA = ENB = 1 and INVA = 0.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "affd0fa6a3c6",
+   "type": "basic",
+   "front": "What is a clock in a digital circuit, and why is it needed?",
+   "back": "A circuit that emits pulses of precise width at precise intervals. It orders events that must happen in a certain sequence.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "40b9778675df",
+   "type": "basic",
+   "front": "What are the rising edge, falling edge and clock cycle time?",
+   "back": "Rising edge: 0 to 1. Falling edge: 1 to 0. Cycle time: the interval between consecutive pulses (clock rates run from about 100 MHz to 4 GHz).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "277f627e5b53",
+   "type": "basic",
+   "front": "What is a latch?",
+   "back": "A circuit that remembers its previous input: a 1-bit memory. A clocked D latch stores D while the clock is 1 and keeps it as long as the power is on.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "ccd36dcb2899",
+   "type": "basic",
+   "front": "Latch vs flip-flop?",
+   "back": "A latch is level-triggered: it stores while the clock is high. A flip-flop is edge-triggered: it samples its input only at the instant of a clock transition.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "c6f573435307",
+   "type": "basic",
+   "front": "How does a pulse generator detect a clock edge?",
+   "back": "It ANDs a signal with its own inverted copy. The inverter has a small delay, so for a brief moment both inputs are 1 after a change, producing a short pulse.",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "65b6b00636b2",
+   "type": "basic",
+   "front": "What is a register, built from what?",
+   "back": "A group of flip-flops that holds a word longer than one bit (e.g. 8 flip-flops for an 8-bit register).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "623d9a8d31b3",
+   "type": "basic",
+   "front": "What is static RAM?",
+   "back": "Memory built from flip-flops: it keeps its contents as long as the power is on, and is very fast (access time of a few nanoseconds).",
+   "deck": "Computer Organization",
+   "chapter": "01 The Digital Logic Level",
+   "source": "The digital logic level",
+   "file": "Flashcards/Computer Science/Computer Organization/01 The Digital Logic Level.md"
+  },
+  {
+   "id": "d4441dad66f2",
+   "type": "basic",
+   "front": "What are the three main components of a computer?",
+   "back": "CPU, memory, and input/output devices, connected by buses.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "3bbc00f7d3f5",
+   "type": "basic",
+   "front": "What is a bus?",
+   "back": "A collection of parallel wires that carry address, data and control signals between components.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "d06946bfcf29",
+   "type": "basic",
+   "front": "What is the von Neumann idea behind modern computers?",
+   "back": "Programs and data are stored together in the same memory; the CPU fetches instructions from that memory and executes them.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "c46107937673",
+   "type": "basic",
+   "front": "Why interpret a machine language instead of executing it all in hardware?",
+   "back": "Hardware is more expensive than software. An interpreter breaks complex instructions into simpler steps, so a cheap simple machine can run a rich instruction set.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "ce3845560d45",
+   "type": "basic",
+   "front": "What is the CPU, and what does it do?",
+   "back": "The \"brain\" of the computer: it fetches instructions from memory, decodes them and executes them, one after another.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "ceb349df126c",
+   "type": "multiline",
+   "front": "What are the three main parts of the CPU?",
+   "back": "- **Control unit**: fetches instructions from memory and determines their type\n- **ALU**: does arithmetic and Boolean operations\n- **Registers**: small, fast memories for temporary results and control information",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "028de37a2c15",
+   "type": "basic",
+   "front": "What does the program counter hold?",
+   "back": "The address of the next instruction to fetch.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "94917b45052c",
+   "type": "basic",
+   "front": "What does the instruction register hold?",
+   "back": "The instruction currently being executed.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "d4f3b22b2e1e",
+   "type": "multiline",
+   "front": "Steps of the fetch-decode-execute cycle?",
+   "back": "1. Fetch the next instruction from memory into the instruction register\n2. Advance the program counter to the following instruction\n3. Determine the type of instruction fetched\n4. If it uses a word in memory, fetch it into a register\n5. Execute the instruction\n6. Go back to step 1",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "87dcdf4668ef",
+   "type": "multiline",
+   "front": "What is the data path, and what happens in one data path cycle?",
+   "back": "- The data path: registers, the ALU and the buses connecting them\n- Two registers feed the ALU input registers\n- The ALU computes (e.g. adds) into its output register\n- The result is stored back into a register, and from there possibly into memory",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "0e18070d1517",
+   "type": "basic",
+   "front": "Register-register vs register-memory instructions?",
+   "back": "Register-register: operands come from registers and the result goes back to a register. Register-memory: words move between memory and registers.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "25bc018c88cf",
+   "type": "basic",
+   "front": "RISC vs CISC in one line?",
+   "back": "RISC: a small set of simple instructions executed directly by hardware. CISC: many complex instructions, often interpreted by microcode.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "e002900db049",
+   "type": "multiline",
+   "front": "The five design principles for modern (RISC) CPUs?",
+   "back": "- All instructions executed directly by hardware: no interpretation level\n- Maximise the rate at which instructions are issued\n- Instructions should be easy to decode: few, regular formats\n- Only loads and stores should reference memory\n- Provide plenty of registers",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "e4f5fe828cbb",
+   "type": "basic",
+   "front": "What is pipelining?",
+   "back": "Splitting instruction execution into stages, each handled by its own hardware unit, so several instructions are in progress at once.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "f6d2f72b04d3",
+   "type": "basic",
+   "front": "The five stages of the classic pipeline?",
+   "back": "Instruction fetch → instruction decode → operand fetch → execution → write back.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "82fe8128e7cc",
+   "type": "basic",
+   "front": "In a 5-stage pipeline, what happens in clock cycle 5?",
+   "back": "Instruction 1 writes back, instruction 2 executes, 3 fetches operands, 4 is decoded, 5 is fetched.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "d744bff21d55",
+   "type": "basic",
+   "front": "What trade-off does pipelining make?",
+   "back": "Latency (how long one instruction takes) stays the same or grows, but bandwidth (instructions completed per second, MIPS) rises.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "7fd42f043c89",
+   "type": "basic",
+   "front": "Instruction-level vs processor-level parallelism?",
+   "back": "Instruction-level (pipelines, superscalar) gains at most about 10×. For bigger gains you need processor-level parallelism: many CPUs working together.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "64b439355ffd",
+   "type": "basic",
+   "front": "What is a memory cell, and what is an address?",
+   "back": "A cell is the smallest addressable unit of memory; the address is its number. Nearly all manufacturers use 8-bit cells (bytes).",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "019fa2795fe6",
+   "type": "basic",
+   "front": "How many different values can a k-bit cell hold?",
+   "back": "$2^k$.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "3b00ee8e205a",
+   "type": "basic",
+   "front": "Bit, byte, word?",
+   "back": "A bit is 0 or 1. A byte is 8 bits. A word is the unit the CPU handles at once, made of bytes: a 32-bit machine has 4-byte words.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "85c384ac74c2",
+   "type": "basic",
+   "front": "Big endian vs little endian?",
+   "back": "Big endian numbers the bytes in a word from the left (high-order) end; little endian from the right (low-order) end.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "d9fba392eaba",
+   "type": "basic",
+   "front": "The integer 6 in a 32-bit word at address 0: which byte holds its bits?",
+   "back": "Byte 3 in big endian, byte 0 in little endian. It is always the low-order (rightmost) byte.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "2de2e5c0ca19",
+   "type": "basic",
+   "front": "Why is byte ordering a problem when machines exchange data?",
+   "back": "Swapping bytes fixes integers but scrambles strings, and the receiver can't tell which is which. You need a standard format that says what each field is.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "b53c56cec3cc",
+   "type": "basic",
+   "front": "Why do computers need a cache?",
+   "back": "CPUs are much faster than main memory. Memory is either big and slow or small and fast, so you keep the most heavily used words in a small fast cache and the CPU looks there first.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "77f6975c7388",
+   "type": "basic",
+   "front": "Order the memory hierarchy from top to bottom.",
+   "back": "Registers → cache → main memory → magnetic or solid-state disk → tape and optical disk.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "74de26538404",
+   "type": "basic",
+   "front": "Going down the memory hierarchy, what increases?",
+   "back": "Access time, storage capacity, and bits per dollar.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "510c5146cf31",
+   "type": "multiline",
+   "front": "Primary vs secondary memory?",
+   "back": "- **Primary** (main memory): holds the running programs and data; fast, volatile\n- **Secondary** (disks): stores data permanently; bigger, slower, non-volatile, and access time depends on where the data sits",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "ee8dfedcd7fa",
+   "type": "basic",
+   "front": "SIMM vs DIMM?",
+   "back": "Memory modules: chips on a small board. A SIMM has a row of connectors on one side; a DIMM has connectors on both sides.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "97888b9933f6",
+   "type": "basic",
+   "front": "What does a motherboard contain?",
+   "back": "The CPU, memory sockets (DIMMs), slots for I/O controllers, and buses etched along the board.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "f9cfa6487dc1",
+   "type": "basic",
+   "front": "What does an I/O device consist of?",
+   "back": "The device itself and its controller, which runs the device and handles its bus access.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "45923e4eb748",
+   "type": "multiline",
+   "front": "How does a disk read work, from command to interrupt?",
+   "back": "1. The program commands the disk controller, which seeks to the right track\n2. The controller reads the bit stream\n3. It writes the data to memory itself, without the CPU: direct memory access (DMA)\n4. When done, it raises an interrupt: the CPU suspends the program, runs the interrupt handler, then resumes",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "5d86c4ea0e16",
+   "type": "basic",
+   "front": "What is an interrupt?",
+   "back": "A signal that makes the CPU suspend the current program and run an interrupt handler, then resume.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "395a506639ff",
+   "type": "basic",
+   "front": "What is the bus arbiter?",
+   "back": "The chip that decides which device gets the bus when several want it at the same time.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "4b9dad9e8712",
+   "type": "basic",
+   "front": "What does PCIe change compared with the old shared bus?",
+   "back": "Instead of one shared parallel bus, devices get point-to-point serial links: one bit at a time, but very fast.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
+  {
+   "id": "d51341b803ac",
+   "type": "basic",
+   "front": "How does a keyboard talk to the CPU?",
+   "back": "Pressing a key causes an interrupt; the handler reads the key code from a register in the keyboard controller. Releasing the key causes a second interrupt.",
+   "deck": "Computer Organization",
+   "chapter": "02 Computer Systems Organization",
+   "source": "Summary",
+   "file": "Flashcards/Computer Science/Computer Organization/02 Computer Systems Organization.md"
+  },
   {
    "id": "1d378e4ee1d8",
    "type": "multiline",
@@ -317,6 +1128,256 @@
    "topics": [
     "coal"
    ]
+  },
+  {
+   "id": "58809f74fd88",
+   "type": "basic",
+   "front": "What does economics study, and what kind of science is it?",
+   "back": "The economic reality. It is an empirical science, and a social science because it is about how people act economically.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "88683297ee72",
+   "type": "basic",
+   "front": "Business administration vs economics (BWL vs VWL)?",
+   "back": "Business administration explains how a single firm operates (investment, finance, marketing, production). Economics looks at the economy as a whole (growth, distribution, unemployment, inflation).",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "052117298c06",
+   "type": "basic",
+   "front": "Microeconomics vs macroeconomics?",
+   "back": "Microeconomics studies individual actors such as households and firms. Macroeconomics studies aggregates: all households, all firms, the state as a whole.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "1ef572d63ec6",
+   "type": "basic",
+   "front": "Into which three parts is economics (VWL) divided?",
+   "back": "Economic theory, economic policy, and public finance.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "afef2c1349e6",
+   "type": "basic",
+   "front": "What is scarcity, and why is it the basis of economics?",
+   "back": "Human wants are unlimited, at least for society as a whole, but the means to satisfy them are limited. So resources must be managed.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "dfc4d08b82ea",
+   "type": "basic",
+   "front": "Two ways to reduce scarcity?",
+   "back": "Limit wants, or increase production.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "cbacd676e122",
+   "type": "basic",
+   "front": "What does \"economising\" mean?",
+   "back": "The planned use of scarce goods to satisfy human wants.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "dffb0a79d227",
+   "type": "basic",
+   "front": "What is opportunity cost?",
+   "back": "What you give up by choosing one option: the production or consumption of the next best alternative.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "0aeb3aee4198",
+   "type": "basic",
+   "front": "What is production?",
+   "back": "The human-directed process of creating goods and services using means of production.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "66f2b833e401",
+   "type": "basic",
+   "front": "Means of production vs factors of production?",
+   "back": "Means of production are all goods used in production. Factors of production are the durable ones: they don't go into the product themselves, only their services do.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "439ad77a8e34",
+   "type": "multiline",
+   "front": "The three classic factors of production?",
+   "back": "- **Labour**: the whole workforce, with its skills and knowledge\n- **Land**: land area and nature\n- **Capital**: produced means of production such as machines, buildings, infrastructure, telecommunications",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "1ed714070c3b",
+   "type": "basic",
+   "front": "How is capital created?",
+   "back": "By saving (giving up consumption) and investing the saved resources to increase the capital stock.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "e172b2d96247",
+   "type": "basic",
+   "front": "What is investment?",
+   "back": "Using resources to increase the stock of means of production (capital).",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "a07755d7e43a",
+   "type": "basic",
+   "front": "What is division of labour?",
+   "back": "Splitting production into sub-tasks carried out by specialised workers, machines or firms.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "04196e04a172",
+   "type": "multiline",
+   "front": "Advantages of division of labour?",
+   "back": "- Specialised machines enable cheaper mass production\n- Each person does what they do best, so productivity rises",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "d159721745ec",
+   "type": "basic",
+   "front": "Why does division of labour require incentives and hierarchies?",
+   "back": "People no longer produce what they consume themselves, so their work is directed by others. Someone has to set the incentives: a hierarchy.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "e93888398ebe",
+   "type": "basic",
+   "front": "What is globalisation, in one phrase?",
+   "back": "Worldwide division of labour.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "0f1c775760df",
+   "type": "basic",
+   "front": "Why is an economy with division of labour an exchange economy, and what does exchange need?",
+   "back": "People trade what they produce, via wages and money, for the goods they need. This requires markets (places to exchange) and money (a medium of exchange).",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "86d710723830",
+   "type": "basic",
+   "front": "What are transaction costs?",
+   "back": "The costs of preparing and carrying out an exchange to reduce its uncertainty, mostly searching for information (e.g. the time spent comparing hotels before booking).",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "f9a4cd385f3c",
+   "type": "basic",
+   "front": "What is an institution?",
+   "back": "A system of mutually respected rules, including the means to enforce them, that makes people's behaviour reliable. Institutions structure economic life and reduce uncertainty.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "7517a8dfc679",
+   "type": "basic",
+   "front": "How do institutions lower transaction costs? Give an example.",
+   "back": "They take on the effort of securing exchanges and set the costs. A bank charges a transfer fee, but you can rely on the money arriving.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "9f171f336f53",
+   "type": "multiline",
+   "front": "Which four questions must every economy's coordination answer?",
+   "back": "- What should be produced?\n- How much?\n- Where and how (with which means)?\n- For whom: who gets the output?",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "9d3213b84679",
+   "type": "multiline",
+   "front": "Two historical ways to coordinate an economy?",
+   "back": "- **Central planning** (vertical): a central authority decides production and consumption and enforces it through a hierarchy with direct orders\n- **Decentralised planning** (horizontal): households and firms decide, guided by the price mechanism and private ownership of the means of production",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "70e4fdba8d3d",
+   "type": "multiline",
+   "front": "The two most important building blocks of an economic system?",
+   "back": "- How production and consumption are planned: central or decentralised\n- Who owns the means of production: private or common (usually state) ownership",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
+  },
+  {
+   "id": "a019f62e1366",
+   "type": "basic",
+   "front": "What is the German Council of Economic Experts (Sachverständigenrat)?",
+   "back": "A body that regularly assesses the overall economic development of Germany.",
+   "deck": "Economics Basics",
+   "chapter": "01 Fundamentals of Economic Activity",
+   "source": "Einleitung der Wirtschaftswissenschaft als Wissenschaft",
+   "file": "Flashcards/Economics/Economics Basics/01 Fundamentals of Economic Activity.md"
   },
   {
    "id": "c2de7a03a51e",
