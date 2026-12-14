@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T17:30:28.392Z",
+ "generatedAt": "2026-12-14T01:46:01.394Z",
  "files": [
   {
    "deck": "Energy and Markets",
@@ -21,6 +21,13 @@
    "source": "",
    "file": "Flashcards/Energy/Energie/02 Energieträger.md",
    "created": "2026-12-10"
+  },
+  {
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md",
+   "created": "2026-12-13"
   },
   {
    "deck": "Financial Markets",
@@ -920,6 +927,656 @@
    "topics": [
     "coal"
    ]
+  },
+  {
+   "id": "fcfb6872862e",
+   "type": "basic",
+   "front": "Why does a firm need an objective?",
+   "back": "Without one there is no measuring point for decisions (e.g. should Disney buy a park or not?).",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "649cb85db249",
+   "type": "basic",
+   "front": "Why should a firm have a single objective?",
+   "back": "It avoids quandaries when choosing between alternatives.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "5e5b0e771abb",
+   "type": "multiline",
+   "front": "Three characteristics of a good objective?",
+   "back": "- **Unambiguous**: decision rules don't vary case by case (which variable? which time period?)\n- **Measurable**: you cannot manage what you cannot measure\n- **Ethical, low side costs**: doesn't damage customers, employees or society",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "5a5d57456b4e",
+   "type": "basic",
+   "front": "What happens to side costs as an objective gets narrower?",
+   "back": "They grow, because the firm focuses on one single variable.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "06258d3814bb",
+   "type": "basic",
+   "front": "Why can no single objective be \"true\" for every stakeholder?",
+   "back": "Stockholders, managers, lenders, employees and society each want different things, so their interests conflict.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "a5bae5a4df7b",
+   "type": "multiline",
+   "front": "Why is stock price maximisation the objective most corporate finance theory uses?",
+   "back": "- Most observable and measurable; reflects most available information\n- Gives constant feedback on how well managers are doing\n- In efficient markets it reflects long-term value\n- Gives a decision rule: take an investment only if it raises the stock price",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "9e195df28279",
+   "type": "multiline",
+   "front": "Which four assumptions must hold for stock price maximisation to be the right objective?",
+   "back": "- Managers put aside their own interests (managers vs stockholders)\n- Lenders are protected from stockholders (stockholders vs bondholders)\n- Managers don't mislead markets (managers vs financial markets)\n- Markets are efficient",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "647a3d919281",
+   "type": "multiline",
+   "front": "Battlefield of corporate governance: what goes wrong between managers and each group?",
+   "back": "- **Stockholders**: have little control; managers put their own interests first\n- **Bondholders**: lend money, get hurt by stockholder actions\n- **Financial markets**: get delayed or misleading information; are volatile, short-term and make mistakes\n- **Society**: bears large social costs that can't be traced to the firm",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "35fb1e952fc1",
+   "type": "basic",
+   "front": "What does the efficient markets theory say?",
+   "back": "Stock prices are an unbiased estimate of the firm's long-term value, based on all available information.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "40ad6439fdbc",
+   "type": "multiline",
+   "front": "What does the efficient markets theory assume?",
+   "back": "- Investors are rational: long-term and risk averse\n- Companies don't mislead markets with false information",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "8913f454674b",
+   "type": "basic",
+   "front": "What is the upside and the downside of *not* using stock price as the objective?",
+   "back": "Upside: you don't depend on markets being efficient. Downside: performance becomes hard to measure.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "22af84590c16",
+   "type": "basic",
+   "front": "What is corporate governance?",
+   "back": "The system of rules and bodies that decides how a company is run and by whom. In practice: can stockholders challenge the CEO, and how bound are managers to stockholders' goals?",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "2554bc1042f5",
+   "type": "basic",
+   "front": "What is, in the end, the point of good corporate governance?",
+   "back": "Being able to replace bad managers in time.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "0260c735b787",
+   "type": "basic",
+   "front": "Why is there a conflict between stockholders and managers?",
+   "back": "Stockholders hire managers to maximise share value, but managers want to keep their job, gain power and maximise their own wealth (agency costs).",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "c093230cbc42",
+   "type": "basic",
+   "front": "Besides different interests, what else drives the principal-agent problem?",
+   "back": "Managers know far more about how the company is really doing than stockholders.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "c240333b315c",
+   "type": "cloze",
+   "text": "Stockholders discipline managers directly through the ==annual meeting== and indirectly through the ==board of directors==.",
+   "cloze": 0,
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "404490a3465f",
+   "type": "cloze",
+   "text": "Stockholders discipline managers directly through the ==annual meeting== and indirectly through the ==board of directors==.",
+   "cloze": 1,
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "2067666ad6c6",
+   "type": "basic",
+   "front": "What is the board of directors?",
+   "back": "The body that oversees management of a public firm: it checks that managers serve stockholders, approves major decisions and votes on the CEO.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "0baf34a79386",
+   "type": "multiline",
+   "front": "Why do boards of directors often fail to discipline managers?",
+   "back": "- Not independent: insiders and CEO affiliates; in the US the CEO often chairs the board\n- Too little time: directors sit on several boards\n- Rely on top management for information, as they aren't industry experts\n- Little skin in the game in the stock price",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "910a5dae252e",
+   "type": "multiline",
+   "front": "Three questions to test a board's independence?",
+   "back": "- Are most directors outsiders?\n- Is the chairman independent of the company? (He sets the agenda.)\n- Are the compensation and audit committees made up entirely of outsiders?",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "e94133216a2d",
+   "type": "multiline",
+   "front": "Why does the annual meeting rarely discipline managers?",
+   "back": "- Most stockholders are passive: for small investors it doesn't pay, large ones lack time to analyse\n- Unhappy stockholders \"vote with their feet\" and sell\n- Depending on proxy rules, votes not cast can end up supporting incumbent management",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "ee50cececf85",
+   "type": "multiline",
+   "front": "How can boards be made more powerful?",
+   "back": "- Smaller, so more effective\n- Outsiders, less biased toward management\n- Paid in equity\n- Nominating committee, so the CEO doesn't pick directors\n- Restricted directorships, so directors focus on this firm\n- Annual CEO evaluation, for faster reaction",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "147c0c3e2fc2",
+   "type": "cloze",
+   "text": "Voting rights: common stock gives ==one vote per share==, preferred stock gives ==no vote==.",
+   "cloze": 0,
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "bb08da88b21a",
+   "type": "cloze",
+   "text": "Voting rights: common stock gives ==one vote per share==, preferred stock gives ==no vote==.",
+   "cloze": 1,
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "fe2add2eebb0",
+   "type": "basic",
+   "front": "Passive vs activist investors?",
+   "back": "Passive investors (big institutions) mostly sell when dissatisfied; activists (private equity, hedge funds) vote and push for change.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "f7005bd0e0a1",
+   "type": "basic",
+   "front": "Which stockholders may have interests that conflict with value maximisation?",
+   "back": "Employees, governments, and corporate cross-holdings (other companies with disproportionate voting rights).",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "450518fb2544",
+   "type": "multiline",
+   "front": "Dual-class shares (insiders hold the voting class): what does this mean for corporate governance?",
+   "back": "- Nonvoting holders have no control over the firm they own\n- Insiders can't be replaced, so they can pursue their own goals\n- Typical harms: overpaying themselves, bad acquisitions, blocking value-creating takeovers",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "74c400a8d311",
+   "type": "basic",
+   "front": "What is greenmail?",
+   "back": "Buying back a hostile acquirer's stake at a premium.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "d9f30c51141a",
+   "type": "basic",
+   "front": "What is a golden parachute?",
+   "back": "A contract clause that gives management a large payout if control of the firm changes.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "a2a6035bd74f",
+   "type": "basic",
+   "front": "What is a poison pill?",
+   "back": "A security that is triggered by a hostile acquisition of the firm.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "1d84c56259d8",
+   "type": "basic",
+   "front": "What are antitakeover amendments?",
+   "back": "Charter amendments, approved by stockholders, that make a change of control less likely.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "6e9d9e911bf0",
+   "type": "multiline",
+   "front": "When can antitakeover amendments be in stockholders' interest?",
+   "back": "- Only when they serve value maximisation, not just protect managers\n- They let management bargain for a higher premium or resist coercive or undervalued offers\n- They need an independent board, otherwise they just entrench managers",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "90d31c5f16d8",
+   "type": "multiline",
+   "front": "How does management compensation align managers with stockholders, and what are the downsides?",
+   "back": "- Tie bonuses to stock performance; pay in stock or options\n- Downside: more incentive to mislead markets\n- Downside: more risk taking, which hurts lenders",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "198a3072d668",
+   "type": "basic",
+   "front": "Why do large option packages push managers toward risk, and who loses?",
+   "back": "Options gain on the upside but lose little on the downside, so managers favour risky bets; lenders bear the extra risk.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "da7e46bd1926",
+   "type": "multiline",
+   "front": "You hold nonvoting shares; the voting control sits with charities headed by the CEO (Reader's Digest). What worries you, and what do you push for?",
+   "back": "- Control and management in the same hands, free to pursue goals other than value\n- Push for share unification into one voting class\n- Separate the CEO's two roles; independent board\n- Selling is a weak threat: it lowers your own sale price",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "4eff3d543081",
+   "type": "basic",
+   "front": "Why do bondholders dislike risky investments more than stockholders?",
+   "back": "Bondholders have a fixed claim: no share of the upside, but exposed to the downside. Stockholders get the full upside and can lose at most 100% (limited liability).",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "e78e16fe936a",
+   "type": "basic",
+   "front": "How does a dividend increase transfer wealth from bondholders?",
+   "back": "Cash leaves the firm, so fewer assets are left to back the debt.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "760ba4aba3ec",
+   "type": "basic",
+   "front": "How does a leveraged buyout transfer wealth from bondholders?",
+   "back": "Much more debt raises default risk while the old bonds keep the same coupon, so their price falls.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "2e9896261d42",
+   "type": "basic",
+   "front": "How does acquiring a risky business transfer wealth from bondholders?",
+   "back": "Stockholders capture the upside; bondholders take more downside for the same fixed claim.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "3f72ab2fd9b1",
+   "type": "multiline",
+   "front": "How do bondholders protect themselves from stockholders?",
+   "back": "- **Covenants**: restrict investment policy, dividends and extra leverage\n- **Bond innovations**: puttable and convertible bonds\n- **Reputation**: a firm that hurts its lenders struggles to borrow again",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "be609d3d8e58",
+   "type": "basic",
+   "front": "What is a puttable bond?",
+   "back": "A bond whose holders can demand repayment of the principal (face value), e.g. when the firm breaks the bond agreement.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "674d864df7ab",
+   "type": "basic",
+   "front": "Why do convertible bonds protect lenders against stockholders?",
+   "back": "Conversion lets bondholders share the upside of risky investments; more risk raises the value of the conversion option.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "9d57bc9fbd60",
+   "type": "multiline",
+   "front": "A bank is both the largest lender and largest stockholder of a firm (Deutsche Bank, Daimler). What conflicts arise?",
+   "back": "- As stockholder it wants value and may back risky projects\n- As lender it wants conservative policy to protect its fixed claim\n- The bigger exposure tends to win\n- It gains inside information and influence over loan pricing and rescue lending",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "c55fddbe03f0",
+   "type": "multiline",
+   "front": "Two reasons markets may not be efficient?",
+   "back": "- **Information problem**: firms reveal information selectively, can delay or fake it; insiders hold private information\n- **Market problem**: investors aren't always rational (tulip mania, dot-com bubble), and insiders can move prices at outsiders' expense",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "0abb6ed40a3e",
+   "type": "basic",
+   "front": "Name five behavioural biases of investors.",
+   "back": "Overconfidence, over-optimism, conservatism, anchoring, availability bias.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "f31cc13d6d8d",
+   "type": "multiline",
+   "front": "\"Stock prices are too volatile for markets to be efficient.\" Comment.",
+   "back": "- Volatility alone proves nothing: each price change can come from new information\n- The real test: can new information justify that much volatility? (Shiller's excess volatility)\n- Efficient means unbiased, not always right",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "9b9a6771be8a",
+   "type": "multiline",
+   "front": "What evidence suggests markets are long-term, not short-term?",
+   "back": "- Markets react positively to R&D, which only pays off long-term\n- Listed firms with no current cash flows can be valued highly\n- Highly valued companies tend to stay highly valued over decades",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "962b779084c2",
+   "type": "basic",
+   "front": "Why shouldn't managers be judged on short-term stock price moves?",
+   "back": "Markets can react negatively to a good long-term investment, and vice versa.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "db0cef07ae6c",
+   "type": "multiline",
+   "front": "How can the link between the firm and financial markets be improved?",
+   "back": "- Strict regulators (e.g. SEC) for timely, true information\n- Free and wide access to information about firms\n- Investors profit from right bets and are penalised for wrong ones",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "387c1991cf3f",
+   "type": "basic",
+   "front": "Give examples where social responsibility and value maximisation go together.",
+   "back": "Worker safety, energy efficiency, and reputation (VW's diesel scandal shows the cost of losing it).",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "1417b92e620d",
+   "type": "multiline",
+   "front": "Does comprehensive legislation make social costs disappear? Why or why not?",
+   "back": "- No: firms still violate when the benefit exceeds the expected penalty\n- Expected penalty depends on its size and the chance of getting caught\n- Laws lag behind new harms; lobbying; firms move abroad\n- Some social costs are hard to measure",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "57d58ecd38dd",
+   "type": "basic",
+   "front": "Why is profit maximisation a weak objective?",
+   "back": "It fosters short-term thinking (e.g. cutting R&D that pays off later) and inherits accounting problems.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "e6bfe9427706",
+   "type": "multiline",
+   "front": "When does maximising market share work, and when does it fail?",
+   "back": "- Works if higher share brings higher margins and profits (scale, network effects, switching costs)\n- Fails if share is bought with price cuts and there are no entry barriers\n- Ignores whether the industry itself is growing",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "b3d11098bcc6",
+   "type": "multiline",
+   "front": "Corporate governance in Germany and Japan: the argument for it, and the drawback?",
+   "back": "- Argument: US investors' short-term focus slows long-term growth; German and Japanese firms look at how the whole industry does\n- Drawback: cross-holdings build big conglomerates that are risk averse and slow, which can hold back innovation",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "daec66611145",
+   "type": "multiline",
+   "front": "You advise a firm in a market you think is inefficient (e.g. Turkey). Would you still maximise the stock price? What instead?",
+   "back": "- No: an inefficient market's price doesn't reflect long-term value\n- Keep value maximisation, but measure value from long-term cash flows, not the price\n- Proxies like market share bring back their own flaws",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "11c73dd9ce2c",
+   "type": "cloze",
+   "text": "Value maximisation with feedback: ==maximise long-term value== → ==get board input== → ==inform the market== → ==watch the market reaction== → ==tie rewards to long-term value==",
+   "cloze": 0,
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "6836a6a22574",
+   "type": "cloze",
+   "text": "Value maximisation with feedback: ==maximise long-term value== → ==get board input== → ==inform the market== → ==watch the market reaction== → ==tie rewards to long-term value==",
+   "cloze": 1,
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "a471edfa0115",
+   "type": "cloze",
+   "text": "Value maximisation with feedback: ==maximise long-term value== → ==get board input== → ==inform the market== → ==watch the market reaction== → ==tie rewards to long-term value==",
+   "cloze": 2,
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "e18c88993aff",
+   "type": "cloze",
+   "text": "Value maximisation with feedback: ==maximise long-term value== → ==get board input== → ==inform the market== → ==watch the market reaction== → ==tie rewards to long-term value==",
+   "cloze": 3,
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "b23d3de2ba71",
+   "type": "cloze",
+   "text": "Value maximisation with feedback: ==maximise long-term value== → ==get board input== → ==inform the market== → ==watch the market reaction== → ==tie rewards to long-term value==",
+   "cloze": 4,
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "5087008ca5a1",
+   "type": "basic",
+   "front": "The market price falls after you announce a decision. What do you do?",
+   "back": "Examine why: reframe it if the information was poor, otherwise modify or abandon the decision.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "7bbae68fdf88",
+   "type": "basic",
+   "front": "Why hold back part of management compensation?",
+   "back": "Until the long-term value increase is confirmed.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "97ddc1daffcc",
+   "type": "multiline",
+   "front": "Damodaran's blueprint for a better objective?",
+   "back": "- Focus on long-term value\n- Improve corporate governance, so bad managers can be replaced\n- Be transparent: explain decisions to the market\n- Tie management rewards to long-term value",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "2d3e41762639",
+   "type": "basic",
+   "front": "Why can Lower Saxony block major decisions at VW with only 20% of the votes?",
+   "back": "The VW Law requires 80% for major decisions instead of the usual 75%.",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
+  },
+  {
+   "id": "fb7fd6968dab",
+   "type": "multiline",
+   "front": "Main corporate governance weaknesses at VW?",
+   "back": "- Complex structure; largest owner is the Porsche/Piëch families via Porsche SE\n- Lower Saxony's blocking minority, with a political interest in jobs\n- Supervisory board full of insiders (ex-VW chairman), employee representatives and government officials\n- Fix: an independent chairman and less government influence",
+   "deck": "Corporate Finance",
+   "chapter": "02 Corporate Governance",
+   "source": "Corporate Governance",
+   "file": "Flashcards/Finance/Corporate Finance/02 Corporate Governance.md"
   },
   {
    "id": "ccecb251828d",
